@@ -1,0 +1,380 @@
+[
+ {
+  "tag": "vimedner_A0_s7",
+  "ds": "vimedner_corrected",
+  "seed": 7,
+  "cfg": "ViMedNER, baseline",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "vimedner_A0_s42",
+  "ds": "vimedner_corrected",
+  "seed": 42,
+  "cfg": "ViMedNER, baseline",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "vimedner_A0_s88",
+  "ds": "vimedner_corrected",
+  "seed": 88,
+  "cfg": "ViMedNER, baseline",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "vimedner_KGF_kgf_s7",
+  "ds": "vimedner_corrected",
+  "seed": 7,
+  "cfg": "ViMedNER, KGF",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/rgcn2_d256_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimedner_KGF_kgf_s42",
+  "ds": "vimedner_corrected",
+  "seed": 42,
+  "cfg": "ViMedNER, KGF",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/rgcn2_d256_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimedner_KGF_kgf_s88",
+  "ds": "vimedner_corrected",
+  "seed": 88,
+  "cfg": "ViMedNER, KGF",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/rgcn2_d256_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimq_A0_s7",
+  "ds": "vimq",
+  "seed": 7,
+  "cfg": "ViMQ, baseline",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "vimq_A0_s42",
+  "ds": "vimq",
+  "seed": 42,
+  "cfg": "ViMQ, baseline",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "vimq_A0_s88",
+  "ds": "vimq",
+  "seed": 88,
+  "cfg": "ViMQ, baseline",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "vimq_KGF_kgf_s7",
+  "ds": "vimq",
+  "seed": 7,
+  "cfg": "ViMQ, KGF",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/rgcn2_d256_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimq_KGF_kgf_s42",
+  "ds": "vimq",
+  "seed": 42,
+  "cfg": "ViMQ, KGF",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/rgcn2_d256_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimq_KGF_kgf_s88",
+  "ds": "vimq",
+  "seed": 88,
+  "cfg": "ViMQ, KGF",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/rgcn2_d256_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "evm_A0_s7",
+  "ds": "envimedner",
+  "seed": 7,
+  "cfg": "En-ViMedNER, baseline",
+  "args": "--datasets envimedner --target envimedner --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "evm_A0_s42",
+  "ds": "envimedner",
+  "seed": 42,
+  "cfg": "En-ViMedNER, baseline",
+  "args": "--datasets envimedner --target envimedner --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "evm_A0_s88",
+  "ds": "envimedner",
+  "seed": 88,
+  "cfg": "En-ViMedNER, baseline",
+  "args": "--datasets envimedner --target envimedner --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "evm_KGF_kgf_s7",
+  "ds": "envimedner",
+  "seed": 7,
+  "cfg": "En-ViMedNER, KGF",
+  "args": "--datasets envimedner --target envimedner --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/rgcn2_d256_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "evm_KGF_kgf_s42",
+  "ds": "envimedner",
+  "seed": 42,
+  "cfg": "En-ViMedNER, KGF",
+  "args": "--datasets envimedner --target envimedner --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/rgcn2_d256_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "evm_KGF_kgf_s88",
+  "ds": "envimedner",
+  "seed": 88,
+  "cfg": "En-ViMedNER, KGF",
+  "args": "--datasets envimedner --target envimedner --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/rgcn2_d256_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "n2c2_A0_s7",
+  "ds": "n2c2_vi",
+  "seed": 7,
+  "cfg": "n2c2 2010, baseline",
+  "args": "--datasets n2c2_vi --target n2c2_vi --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "n2c2_A0_s42",
+  "ds": "n2c2_vi",
+  "seed": 42,
+  "cfg": "n2c2 2010, baseline",
+  "args": "--datasets n2c2_vi --target n2c2_vi --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "n2c2_A0_s88",
+  "ds": "n2c2_vi",
+  "seed": 88,
+  "cfg": "n2c2 2010, baseline",
+  "args": "--datasets n2c2_vi --target n2c2_vi --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "n2c2kg_softkgcf_fphi_s7",
+  "ds": "n2c2_vi",
+  "seed": 7,
+  "cfg": "n2c2 2010, KGF",
+  "args": "--datasets n2c2_vi --target n2c2_vi --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/rgcn2_d256_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "n2c2kg_softkgcf_fphi_s42",
+  "ds": "n2c2_vi",
+  "seed": 42,
+  "cfg": "n2c2 2010, KGF",
+  "args": "--datasets n2c2_vi --target n2c2_vi --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/rgcn2_d256_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "n2c2kg_softkgcf_fphi_s88",
+  "ds": "n2c2_vi",
+  "seed": 88,
+  "cfg": "n2c2 2010, KGF",
+  "args": "--datasets n2c2_vi --target n2c2_vi --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/rgcn2_d256_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "n2c2kg_softkgcx_fphi_s7",
+  "ds": "n2c2_vi",
+  "seed": 7,
+  "cfg": "n2c2 2010, KGF (ComplEx, no cross-fitting)",
+  "args": "--datasets n2c2_vi --target n2c2_vi --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "n2c2kg_softkgcx_fphi_s42",
+  "ds": "n2c2_vi",
+  "seed": 42,
+  "cfg": "n2c2 2010, KGF (ComplEx, no cross-fitting)",
+  "args": "--datasets n2c2_vi --target n2c2_vi --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "n2c2kg_softkgcx_fphi_s88",
+  "ds": "n2c2_vi",
+  "seed": 88,
+  "cfg": "n2c2 2010, KGF (ComplEx, no cross-fitting)",
+  "args": "--datasets n2c2_vi --target n2c2_vi --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "n2c2kg_softkgcb_fphi_s7",
+  "ds": "n2c2_vi",
+  "seed": 7,
+  "cfg": "n2c2 2010, KGF (concatenated, no cross-fitting)",
+  "args": "--datasets n2c2_vi --target n2c2_vi --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/combo_rgcn2_d256+complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "n2c2kg_softkgcb_fphi_s42",
+  "ds": "n2c2_vi",
+  "seed": 42,
+  "cfg": "n2c2 2010, KGF (concatenated, no cross-fitting)",
+  "args": "--datasets n2c2_vi --target n2c2_vi --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/combo_rgcn2_d256+complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "n2c2kg_softkgcb_fphi_s88",
+  "ds": "n2c2_vi",
+  "seed": 88,
+  "cfg": "n2c2 2010, KGF (concatenated, no cross-fitting)",
+  "args": "--datasets n2c2_vi --target n2c2_vi --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/combo_rgcn2_d256+complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "n2c2p20_A0_s7",
+  "ds": "n2c2_vi_p20",
+  "seed": 7,
+  "cfg": "n2c2 2010 (20% of data), baseline",
+  "args": "--datasets n2c2_vi_p20 --target n2c2_vi_p20 --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "n2c2p20_A0_s42",
+  "ds": "n2c2_vi_p20",
+  "seed": 42,
+  "cfg": "n2c2 2010 (20% of data), baseline",
+  "args": "--datasets n2c2_vi_p20 --target n2c2_vi_p20 --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "n2c2p20_A0_s88",
+  "ds": "n2c2_vi_p20",
+  "seed": 88,
+  "cfg": "n2c2 2010 (20% of data), baseline",
+  "args": "--datasets n2c2_vi_p20 --target n2c2_vi_p20 --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8"
+ },
+ {
+  "tag": "n2c2p20_softkgcb_fphi_s7",
+  "ds": "n2c2_vi_p20",
+  "seed": 7,
+  "cfg": "n2c2 2010 (20% of data), KGF (concatenated)",
+  "args": "--datasets n2c2_vi_p20 --target n2c2_vi_p20 --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/combo_rgcn2_d256+complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "n2c2p20_softkgcb_fphi_s42",
+  "ds": "n2c2_vi_p20",
+  "seed": 42,
+  "cfg": "n2c2 2010 (20% of data), KGF (concatenated)",
+  "args": "--datasets n2c2_vi_p20 --target n2c2_vi_p20 --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/combo_rgcn2_d256+complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "n2c2p20_softkgcb_fphi_s88",
+  "ds": "n2c2_vi_p20",
+  "seed": 88,
+  "cfg": "n2c2 2010 (20% of data), KGF (concatenated)",
+  "args": "--datasets n2c2_vi_p20 --target n2c2_vi_p20 --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/combo_rgcn2_d256+complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimedner_KGF_rand_s7",
+  "ds": "vimedner_corrected",
+  "seed": 7,
+  "cfg": "ViMedNER, KGF (random vector per concept)",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_identity_ablation/rand_node_d256_seed0_c.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimedner_KGF_rand_s42",
+  "ds": "vimedner_corrected",
+  "seed": 42,
+  "cfg": "ViMedNER, KGF (random vector per concept)",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_identity_ablation/rand_node_d256_seed0_c.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimedner_KGF_rand_s88",
+  "ds": "vimedner_corrected",
+  "seed": 88,
+  "cfg": "ViMedNER, KGF (random vector per concept)",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_identity_ablation/rand_node_d256_seed0_c.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimedner_KGF_semtype_s7",
+  "ds": "vimedner_corrected",
+  "seed": 7,
+  "cfg": "ViMedNER, KGF (random vector per semantic type)",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_identity_ablation/semtype_d256_seed1_c.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimedner_KGF_semtype_s42",
+  "ds": "vimedner_corrected",
+  "seed": 42,
+  "cfg": "ViMedNER, KGF (random vector per semantic type)",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_identity_ablation/semtype_d256_seed1_c.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimedner_KGF_semtype_s88",
+  "ds": "vimedner_corrected",
+  "seed": 88,
+  "cfg": "ViMedNER, KGF (random vector per semantic type)",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_identity_ablation/semtype_d256_seed1_c.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimedner_KGF_complex_s7",
+  "ds": "vimedner_corrected",
+  "seed": 7,
+  "cfg": "ViMedNER, KGF (ComplEx)",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimedner_KGF_complex_s42",
+  "ds": "vimedner_corrected",
+  "seed": 42,
+  "cfg": "ViMedNER, KGF (ComplEx)",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimedner_KGF_complex_s88",
+  "ds": "vimedner_corrected",
+  "seed": 88,
+  "cfg": "ViMedNER, KGF (ComplEx)",
+  "args": "--datasets vimedner_corrected --target vimedner_corrected --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimq_KGF_rand_s7",
+  "ds": "vimq",
+  "seed": 7,
+  "cfg": "ViMQ, KGF (random vector per concept)",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_identity_ablation/rand_node_d256_seed0_c.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimq_KGF_rand_s42",
+  "ds": "vimq",
+  "seed": 42,
+  "cfg": "ViMQ, KGF (random vector per concept)",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_identity_ablation/rand_node_d256_seed0_c.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimq_KGF_rand_s88",
+  "ds": "vimq",
+  "seed": 88,
+  "cfg": "ViMQ, KGF (random vector per concept)",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_identity_ablation/rand_node_d256_seed0_c.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimq_KGF_semtype_s7",
+  "ds": "vimq",
+  "seed": 7,
+  "cfg": "ViMQ, KGF (random vector per semantic type)",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_identity_ablation/semtype_d256_seed1_c.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimq_KGF_semtype_s42",
+  "ds": "vimq",
+  "seed": 42,
+  "cfg": "ViMQ, KGF (random vector per semantic type)",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_identity_ablation/semtype_d256_seed1_c.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimq_KGF_semtype_s88",
+  "ds": "vimq",
+  "seed": 88,
+  "cfg": "ViMQ, KGF (random vector per semantic type)",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_identity_ablation/semtype_d256_seed1_c.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimq_KGF_complex_s7",
+  "ds": "vimq",
+  "seed": 7,
+  "cfg": "ViMQ, KGF (ComplEx)",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimq_KGF_complex_s42",
+  "ds": "vimq",
+  "seed": 42,
+  "cfg": "ViMQ, KGF (ComplEx)",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ },
+ {
+  "tag": "vimq_KGF_complex_s88",
+  "ds": "vimq",
+  "seed": 88,
+  "cfg": "ViMQ, KGF (ComplEx)",
+  "args": "--datasets vimq --target vimq --o_weight 0.2 --dropout 0.5 --epochs 60 --patience 8 --kg_emb {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/complex_d512_s42.npz --d_kg 32 --soft_kg_termvecs {PROJECT_ROOT}/UnifiedKG/ViUnifiedKG/emb_uofam/soft_kg_termvecs_contrastive.npz --kg_crossfit 5 --soft_kg_min_score 0.7"
+ }
+]

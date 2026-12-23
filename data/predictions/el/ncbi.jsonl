@@ -1,0 +1,706 @@
+{"mention": "quá tải đồng", "gold": ["C0023895", "C0086565"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh gan", "gold": ["C0023895", "C0086565"], "llm_pick": 1, "llm_pred": "C0023895"}
+{"mention": "WD", "gold": ["C0019202", "C1527352"], "llm_pick": 0, "llm_pred": null}
+{"mention": "WD", "gold": ["C0019202", "C1527352"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "FAP", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "đa polyp tuyến gia đình", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 1, "llm_pred": "C0032580"}
+{"mention": "FAP", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "polyp tuyến đại tràng", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 1, "llm_pred": "C0850572"}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "FAP", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "FAP", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "Bệnh phenylketonuria", "gold": ["C0031485", "C0268465", "C0751434", "C0751435", "C0751436"], "llm_pick": 1, "llm_pred": "C0031485"}
+{"mention": "PKU", "gold": ["C0031485", "C0268465", "C0751434", "C0751435", "C0751436"], "llm_pick": 0, "llm_pred": null}
+{"mention": "tăng phenylalanine máu nhẹ", "gold": ["C0031485", "C0268465", "C0751434", "C0751435", "C0751436"], "llm_pick": 9, "llm_pred": "C0751435"}
+{"mention": "MHP", "gold": ["C0031485", "C0268465", "C0751434", "C0751435", "C0751436"], "llm_pick": 0, "llm_pred": null}
+{"mention": "rối loạn alen", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 0, "llm_pred": null}
+{"mention": "cơ dystrophy cơ tính", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "Cơ dystrophy cơ tính", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "Đị hợp tử mẹ", "gold": ["C0949628", "C0969675", "C0969676"], "llm_pick": 2, "llm_pred": "C1710709"}
+{"mention": "hội chứng Prader-Willi", "gold": ["C0032897", "C0265222"], "llm_pick": 1, "llm_pred": "C0032897"}
+{"mention": "Đị hợp tử đơn thân mẹ ( UPD ) nhiễm sắc thể 15", "gold": ["C2931707"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hội chứng Prader-Willi", "gold": ["C0032897", "C0265222"], "llm_pick": 1, "llm_pred": "C0032897"}
+{"mention": "PWS", "gold": ["C0032897", "C0265222"], "llm_pick": 0, "llm_pred": null}
+{"mention": "đị hợp tử 15 mẹ", "gold": ["C2931707"], "llm_pick": 0, "llm_pred": null}
+{"mention": "PWS", "gold": ["C0032897", "C0265222"], "llm_pick": 0, "llm_pred": null}
+{"mention": "PWS", "gold": ["C0032897", "C0265222"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hội chứng Prader-Willi", "gold": ["C0032897", "C0265222"], "llm_pick": 1, "llm_pred": "C0032897"}
+{"mention": "hội chứng Prader-Willi", "gold": ["C0032897", "C0265222"], "llm_pick": 1, "llm_pred": "C0032897"}
+{"mention": "Đị hợp tử mẹ", "gold": ["C0949628", "C0969675", "C0969676"], "llm_pick": 0, "llm_pred": null}
+{"mention": "Đị hợp đơn thân", "gold": ["C0949628", "C0969675", "C0969676"], "llm_pick": 0, "llm_pred": null}
+{"mention": "PWS", "gold": ["C0032897", "C0265222"], "llm_pick": 0, "llm_pred": null}
+{"mention": "UPD 15 mẹ", "gold": ["C2931707"], "llm_pick": 0, "llm_pred": null}
+{"mention": "PWS", "gold": ["C0032897", "C0265222"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "Loạn dưỡng cơ do teo não - giãn mạch", "gold": ["C0004135"], "llm_pick": 1, "llm_pred": "C5787867"}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "loạn dưỡng cơ do teo não - giãn mạch", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư võng mạc đơn bên", "gold": ["C0035335", "C0751483", "C0751484", "C5779888", "C5940808", "C5940809"], "llm_pick": 1, "llm_pred": "C0854915"}
+{"mention": "ung thư võng mạc đơn bên", "gold": ["C0035335", "C0751483", "C0751484", "C5779888", "C5940808", "C5940809"], "llm_pick": 1, "llm_pred": "C0854915"}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "ung thư võng mạc", "gold": ["C0035335", "C0751483", "C0751484", "C5779888", "C5940808", "C5940809"], "llm_pick": 1, "llm_pred": "C0035335"}
+{"mention": "ung thư võng mạc một bên đơn độc", "gold": ["C0035335", "C0751483", "C0751484", "C5779888", "C5940808", "C5940809"], "llm_pick": 1, "llm_pred": "C0854915"}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 2, "llm_pred": "C3273930"}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 2, "llm_pred": "C3273930"}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 2, "llm_pred": "C3273930"}
+{"mention": "ung thư võng mạc hai bên", "gold": ["C0035335", "C0751483", "C0751484", "C5779888", "C5940808", "C5940809"], "llm_pick": 1, "llm_pred": "C0854914"}
+{"mention": "ung thư võng mạc", "gold": ["C0035335", "C0751483", "C0751484", "C5779888", "C5940808", "C5940809"], "llm_pick": 1, "llm_pred": "C0035335"}
+{"mention": "dị tật mắt bẩm sinh", "gold": ["C0015393"], "llm_pick": 1, "llm_pred": "C0015393"}
+{"mention": "không mống mắt", "gold": ["C0003076"], "llm_pick": 1, "llm_pred": "C0003076"}
+{"mention": "sự vắng mặt mống mắt bẩm sinh", "gold": ["C0003076"], "llm_pick": 4, "llm_pred": "C0003076"}
+{"mention": "dị tật mắt", "gold": ["C0015393"], "llm_pick": 1, "llm_pred": "C0015393"}
+{"mention": "không mống mắt", "gold": ["C0003076"], "llm_pick": 1, "llm_pred": "C0003076"}
+{"mention": "aniridia", "gold": ["C0003076"], "llm_pick": 0, "llm_pred": null}
+{"mention": "chứng vô mống mắt", "gold": ["C0003076"], "llm_pick": 1, "llm_pred": "C0003076"}
+{"mention": "lệch đồng tử", "gold": ["C1271219"], "llm_pick": 0, "llm_pred": null}
+{"mention": "đồng tử lệch vị trí", "gold": ["C1271219"], "llm_pick": 4, "llm_pred": "C0271135"}
+{"mention": "run mắt bẩm sinh", "gold": ["C0700501"], "llm_pick": 6, "llm_pred": "C0700501"}
+{"mention": "tầm nhìn tìm kiếm", "gold": ["C0700501"], "llm_pick": 0, "llm_pred": null}
+{"mention": "không mống mắt", "gold": ["C0003076"], "llm_pick": 1, "llm_pred": "C0003076"}
+{"mention": "loạn dưỡng cơ co cứng", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 1, "llm_pred": "C0027126"}
+{"mention": "loạn dưỡng cơ co cứng", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 1, "llm_pred": "C0027126"}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh di truyền", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 1, "llm_pred": "C0019247"}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "chứng teo tiểu não - giãn mạch", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bạch cầu cấp", "gold": ["C0023418"], "llm_pick": 1, "llm_pred": "C0085669"}
+{"mention": "u lympho", "gold": ["C0024299"], "llm_pick": 1, "llm_pred": "C0024299"}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "chứng teo tiểu não - giãn mạch", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "suy thoái tiểu não", "gold": ["C0004138", "C0024814", "C0033132", "C0037952", "C0270749", "C0270755", "C0393519", "C0393524"], "llm_pick": 1, "llm_pred": "C0262404"}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "teo tiểu não", "gold": ["C0004138", "C0024814", "C0033132", "C0037952", "C0270749", "C0270755", "C0393519", "C0393524"], "llm_pick": 1, "llm_pred": "C0740279"}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bạch cầu", "gold": ["C0023418"], "llm_pick": 1, "llm_pred": "C0023516"}
+{"mention": "u lympho", "gold": ["C0024299"], "llm_pick": 1, "llm_pred": "C0024299"}
+{"mention": "u lympho Hodgkin", "gold": ["C0019829", "C0152266", "C0152267", "C0220597", "C1266194", "C1334968"], "llm_pick": 2, "llm_pred": "C0019829"}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư vú / buồng trứng", "gold": ["C0677776"], "llm_pick": 10, "llm_pred": "C0677776"}
+{"mention": "ung thư vú / buồng trứng", "gold": ["C0677776"], "llm_pick": 10, "llm_pred": "C0677776"}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "ung thư vú - buồng trứng", "gold": ["C0677776"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư vú / buồng trứng", "gold": ["C0677776"], "llm_pick": 10, "llm_pred": "C0677776"}
+{"mention": "ung thư buồng trứng di truyền", "gold": ["C0677776"], "llm_pick": 8, "llm_pred": "C4688331"}
+{"mention": "Ung thư Buồng Trứng Di Truyền", "gold": ["C0677776"], "llm_pick": 1, "llm_pred": "C1333992"}
+{"mention": "ung thư buồng trứng", "gold": ["C0919267", "C1140680"], "llm_pick": 1, "llm_pred": "C1140680"}
+{"mention": "ung thư buồng trứng", "gold": ["C0919267", "C1140680"], "llm_pick": 1, "llm_pred": "C1140680"}
+{"mention": "các dạng di truyền của ung thư buồng trứng", "gold": ["C0677776"], "llm_pick": 1, "llm_pred": "C1333992"}
+{"mention": "ung thư buồng trứng di truyền", "gold": ["C0677776"], "llm_pick": 8, "llm_pred": "C4688331"}
+{"mention": "ung thư buồng trứng", "gold": ["C0919267", "C1140680"], "llm_pick": 1, "llm_pred": "C1140680"}
+{"mention": "ung thư buồng trứng", "gold": ["C0919267", "C1140680"], "llm_pick": 1, "llm_pred": "C1140680"}
+{"mention": "ung thư buồng trứng", "gold": ["C0919267", "C1140680"], "llm_pick": 1, "llm_pred": "C1140680"}
+{"mention": "ung thư vú và buồng trứng", "gold": ["C0677776"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "ung thư vú / buồng trứng", "gold": ["C0677776"], "llm_pick": 10, "llm_pred": "C0677776"}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "ung thư buồng trứng", "gold": ["C0919267", "C1140680"], "llm_pick": 1, "llm_pred": "C1140680"}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "ung thư vú / buồng trứng", "gold": ["C0677776"], "llm_pick": 10, "llm_pred": "C0677776"}
+{"mention": "không mống mắt", "gold": ["C0003076"], "llm_pick": 1, "llm_pred": "C0003076"}
+{"mention": "bất thường Peters", "gold": ["C0344559"], "llm_pick": 0, "llm_pred": null}
+{"mention": "viêm giác mạc trội tự thân", "gold": ["C1835698"], "llm_pick": 6, "llm_pred": "C1835698"}
+{"mention": "không mống mắt", "gold": ["C0003076"], "llm_pick": 1, "llm_pred": "C0003076"}
+{"mention": "không mống mắt", "gold": ["C0003076"], "llm_pick": 1, "llm_pred": "C0003076"}
+{"mention": "aniridia", "gold": ["C0003076"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hemochromatosis", "gold": ["C0018995", "C0392514"], "llm_pick": 3, "llm_pred": "C0392514"}
+{"mention": "bệnh quá tải sắt", "gold": ["C0282193"], "llm_pick": 1, "llm_pred": "C0282193"}
+{"mention": "hemochromatosis di truyền", "gold": ["C0018995", "C0392514"], "llm_pick": 4, "llm_pred": "C2827503"}
+{"mention": "u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "ung thư vú và / hoặc buồng trứng", "gold": ["C0677776"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "ung thư vú và / hoặc buồng trứng di truyền", "gold": ["C0677776"], "llm_pick": 2, "llm_pred": "C0677776"}
+{"mention": "bệnh xanthomatosis sừng tuỷ", "gold": ["C0238052"], "llm_pick": 1, "llm_pred": "C0238052"}
+{"mention": "CTX", "gold": ["C0238052"], "llm_pick": 1, "llm_pred": "C0238052"}
+{"mention": "bệnh loạn dưỡng tuỷ vỏ thượng thận", "gold": ["C0162309", "C1527231"], "llm_pick": 7, "llm_pred": "C1527231"}
+{"mention": "bệnh loạn dưỡng tuỷ vỏ thượng thận", "gold": ["C0162309", "C1527231"], "llm_pick": 7, "llm_pred": "C1527231"}
+{"mention": "ALD", "gold": ["C0162309", "C1527231"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ALD", "gold": ["C0162309", "C1527231"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ALD", "gold": ["C0162309", "C1527231"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh Alzheimer", "gold": ["C0002395", "C0011265", "C0276496", "C0494463", "C0546126", "C0750900", "C0750901"], "llm_pick": 1, "llm_pred": "C0002395"}
+{"mention": "AD", "gold": ["C0002395", "C0011265", "C0276496", "C0494463", "C0546126", "C0750900", "C0750901"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bất thường ở hai bán cầu tiểu não", "gold": ["C0007760"], "llm_pick": 9, "llm_pred": "C0228465"}
+{"mention": "tróc myelin khối lượng lớn ở chất trắng não", "gold": ["C0011303", "C0011304", "C2350037"], "llm_pick": 4, "llm_pred": "C1856001"}
+{"mention": "ALD", "gold": ["C0162309", "C1527231"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hội chứng Pendred", "gold": ["C0271829"], "llm_pick": 1, "llm_pred": "C0271829"}
+{"mention": "Hội chứng Pendred", "gold": ["C0271829"], "llm_pick": 1, "llm_pred": "C0271829"}
+{"mention": "rối loạn lặn liên kết nhiễm sắc thể thường", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 2, "llm_pred": "C0265388"}
+{"mention": "điếc", "gold": ["C0011052", "C0011053", "C0086395", "C0151585", "C0581883", "C0751068", "C4082305"], "llm_pick": 2, "llm_pred": "C0011053"}
+{"mention": "phù giáp", "gold": ["C0018021"], "llm_pick": 1, "llm_pred": "C5394855"}
+{"mention": "PDS", "gold": ["C0271829"], "llm_pick": 0, "llm_pred": null}
+{"mention": "Pendred", "gold": ["C0271829"], "llm_pick": 0, "llm_pred": null}
+{"mention": "Pendred", "gold": ["C0271829"], "llm_pick": 0, "llm_pred": null}
+{"mention": "PDS", "gold": ["C0271829"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hội chứng Pendred", "gold": ["C0271829"], "llm_pick": 1, "llm_pred": "C0271829"}
+{"mention": "AGU", "gold": ["C0268225"], "llm_pick": 0, "llm_pred": null}
+{"mention": "AGU", "gold": ["C0268225"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh Cowden", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hội chứng Bannayan-Zonana", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 1, "llm_pred": "C0265326"}
+{"mention": "hội chứng u lành tính", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 1, "llm_pred": "C0086692"}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "hội chứng u lành tính", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 1, "llm_pred": "C0086692"}
+{"mention": "bệnh Cowden", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "CD", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hội chứng Bannayan-Zonana ( BZS ) hoặc Ruvalcaba-Riley-Smith", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 1, "llm_pred": "C0265326"}
+{"mention": "CD", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "BZS", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "CD", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "CD", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "CD", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "BZS", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "CD", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "BZS", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "BZS", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "CD", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "CD", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh vú", "gold": ["C0006145", "C1449718"], "llm_pick": 1, "llm_pred": "C0006145"}
+{"mention": "bệnh vú ác tính", "gold": ["C0006145", "C1449718"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "CD", "gold": ["C0018553", "C0265326", "C0391826", "C1959582"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư đại trực tràng di truyền không đa polyp", "gold": ["C0009405", "C1333990", "C2936783", "C4552100"], "llm_pick": 1, "llm_pred": "C1333990"}
+{"mention": "ung thư đại trực tràng di truyền không đa polyp", "gold": ["C0009405", "C1333990", "C2936783", "C4552100"], "llm_pick": 1, "llm_pred": "C1333990"}
+{"mention": "HNPCC", "gold": ["C0009405", "C1333990", "C2936783", "C4552100"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "Ung thư thận Wilms", "gold": ["C0027708", "C2930471"], "llm_pick": 1, "llm_pred": "C0027708"}
+{"mention": "ung thư thận Wilms", "gold": ["C0027708", "C2930471"], "llm_pick": 1, "llm_pred": "C0027708"}
+{"mention": "giả nữ hoá ở nam giới", "gold": ["C0238395", "C2751824", "C3489793"], "llm_pick": 6, "llm_pred": "C0238395"}
+{"mention": "hội chứng Denys-Drash", "gold": ["C0950121"], "llm_pick": 1, "llm_pred": "C0950121"}
+{"mention": "bệnh hemochromatosis di truyền", "gold": ["C0018995", "C0392514"], "llm_pick": 6, "llm_pred": "C2827503"}
+{"mention": "HH", "gold": ["C0018995", "C0392514"], "llm_pick": 0, "llm_pred": null}
+{"mention": "HH", "gold": ["C0018995", "C0392514"], "llm_pick": 0, "llm_pred": null}
+{"mention": "HH", "gold": ["C0018995", "C0392514"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "bệnh Huntington", "gold": ["C0020179", "C0393574", "C0751207", "C0751208"], "llm_pick": 1, "llm_pred": "C0020179"}
+{"mention": "bệnh Huntington", "gold": ["C0020179", "C0393574", "C0751207", "C0751208"], "llm_pick": 1, "llm_pred": "C0020179"}
+{"mention": "HD", "gold": ["C0020179", "C0393574", "C0751207", "C0751208"], "llm_pick": 0, "llm_pred": null}
+{"mention": "HD", "gold": ["C0020179", "C0393574", "C0751207", "C0751208"], "llm_pick": 0, "llm_pred": null}
+{"mention": "HD", "gold": ["C0020179", "C0393574", "C0751207", "C0751208"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh Wilson", "gold": ["C0019202", "C1527352"], "llm_pick": 2, "llm_pred": "C0019202"}
+{"mention": "bệnh Wilson", "gold": ["C0019202", "C1527352"], "llm_pick": 2, "llm_pred": "C0019202"}
+{"mention": "bệnh Wilson", "gold": ["C0019202", "C1527352"], "llm_pick": 2, "llm_pred": "C0019202"}
+{"mention": "viêm cầu thận có tiểu máu", "gold": ["C0017658", "C1704377"], "llm_pick": 1, "llm_pred": "C0017658"}
+{"mention": "bất thường màng đáy cầu thận", "gold": ["C0017658", "C1704377"], "llm_pick": 0, "llm_pred": null}
+{"mention": "đái tháo đường", "gold": ["C0011849"], "llm_pick": 1, "llm_pred": "C0011849"}
+{"mention": "teo thị thần kinh", "gold": ["C0029124"], "llm_pick": 1, "llm_pred": "C0029124"}
+{"mention": "đái tháo đường phụ thuộc insulin", "gold": ["C0011854", "C0205734", "C0342302", "C3837958"], "llm_pick": 1, "llm_pred": "C0011854"}
+{"mention": "teo thị thần kinh", "gold": ["C0029124"], "llm_pick": 1, "llm_pred": "C0029124"}
+{"mention": "viêm màng não do não mô cầu", "gold": ["C0025294", "C1135745", "C1135746", "C1135747", "C1136209", "C1136210"], "llm_pick": 3, "llm_pred": "C0025294"}
+{"mention": "viêm màng não", "gold": ["C0025289", "C0030167"], "llm_pick": 5, "llm_pred": "C0025294"}
+{"mention": "nhiễm trùng do Neisseria", "gold": ["C0085396"], "llm_pick": 1, "llm_pred": "C1444087"}
+{"mention": "Rối loạn vận động mắt", "gold": ["C0015393"], "llm_pick": 2, "llm_pred": "C1290846"}
+{"mention": "chứng teo tiểu não thể I trội trên nhiễm sắc thể thường", "gold": ["C0087012", "C0752120", "C0752121", "C0752122", "C0752123", "C0752124", "C0752125", "C5544494", "C5848204"], "llm_pick": 0, "llm_pred": null}
+{"mention": "SCA3", "gold": ["C0024408", "C0751668", "C0751669", "C0751670", "C0751671"], "llm_pick": 0, "llm_pred": null}
+{"mention": "run mắt do kích thích nhìn", "gold": ["C0028738", "C0155380", "C0240595", "C0271382", "C0271383", "C0271384", "C0271385", "C0271386", "C0271387", "C0271388", "C0271389", "C0344243", "C0520731", "C0521753", "C0521754", "C0521755", "C0521756", "C0521757", "C0521759", "C0521760", "C0521761"], "llm_pick": 4, "llm_pred": "C5574666"}
+{"mention": "mắt giật do nhìn", "gold": ["C0028738", "C0155380", "C0240595", "C0271382", "C0271383", "C0271384", "C0271385", "C0271386", "C0271387", "C0271388", "C0271389", "C0344243", "C0520731", "C0521753", "C0521754", "C0521755", "C0521756", "C0521757", "C0521759", "C0521760", "C0521761"], "llm_pick": 1, "llm_pred": "C5574666"}
+{"mention": "SCA3", "gold": ["C0024408", "C0751668", "C0751669", "C0751670", "C0751671"], "llm_pick": 0, "llm_pred": null}
+{"mention": "SCA3", "gold": ["C0024408", "C0751668", "C0751669", "C0751670", "C0751671"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ataxia-telangiectasia", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "Ataxia-telangiectasia", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "rối loạn đa hệ thống lặn", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "u tân sinh lympho", "gold": ["C0024299"], "llm_pick": 1, "llm_pred": "C0024299"}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "T-PLL", "gold": ["C0023494", "C2363142"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "T-PLL tự phát", "gold": ["C0023494", "C2363142"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ức chế khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C1519692"}
+{"mention": "T-PLL", "gold": ["C0023494", "C2363142"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh trội trên nhiễm sắc thể thường", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 1, "llm_pred": "C0265385"}
+{"mention": "đái tháo đường phụ thuộc insulin", "gold": ["C0011854", "C0205734", "C0342302", "C3837958"], "llm_pick": 1, "llm_pred": "C0011854"}
+{"mention": "IDDM", "gold": ["C0011854", "C0205734", "C0342302", "C3837958"], "llm_pick": 0, "llm_pred": null}
+{"mention": "đái tháo đường", "gold": ["C0011849"], "llm_pick": 1, "llm_pred": "C0011849"}
+{"mention": "ataxia-telangiectasia", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "rối loạn lặn liên kết nhiễm sắc thể thường", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 2, "llm_pred": "C0265388"}
+{"mention": "ataxia-telangiectasia", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "tích tụ sắt", "gold": ["C0282193"], "llm_pick": 2, "llm_pred": "C0282193"}
+{"mention": "xơ gan", "gold": ["C0023890", "C0239946"], "llm_pick": 1, "llm_pred": "C0023890"}
+{"mention": "bệnh hemochromatosis", "gold": ["C0018995", "C0392514"], "llm_pick": 1, "llm_pred": "C0018995"}
+{"mention": "bệnh hemochromatosis", "gold": ["C0018995", "C0392514"], "llm_pick": 1, "llm_pred": "C0018995"}
+{"mention": "bệnh hemochromatosis", "gold": ["C0018995", "C0392514"], "llm_pick": 1, "llm_pred": "C0018995"}
+{"mention": "xơ gan", "gold": ["C0023890", "C0239946"], "llm_pick": 1, "llm_pred": "C0023890"}
+{"mention": "không mống mắt", "gold": ["C0003076"], "llm_pick": 1, "llm_pred": "C0003076"}
+{"mention": "dị dạng Peters", "gold": ["C0344559"], "llm_pick": 0, "llm_pred": null}
+{"mention": "đục thuỷ tinh thể bẩm sinh", "gold": ["C0086543", "C0524524", "C1510497"], "llm_pick": 1, "llm_pred": "C0009691"}
+{"mention": "viêm giác mạc trội tự thân", "gold": ["C1835698"], "llm_pick": 4, "llm_pred": "C4302141"}
+{"mention": "không mống mắt", "gold": ["C0003076"], "llm_pick": 1, "llm_pred": "C0003076"}
+{"mention": "hội chứng Stuve-Wiedemann", "gold": ["C0796176"], "llm_pick": 1, "llm_pred": "C0796176"}
+{"mention": "SWS", "gold": ["C0796176"], "llm_pick": 0, "llm_pred": null}
+{"mention": "cong xương", "gold": ["C1859371"], "llm_pick": 1, "llm_pred": "C0575137"}
+{"mention": "dị tật xương", "gold": ["C0265287", "C1386091", "C3489726"], "llm_pick": 1, "llm_pred": "C0795693"}
+{"mention": "co rút", "gold": ["C0009917"], "llm_pick": 3, "llm_pred": "C0009917"}
+{"mention": "tử vong sớm", "gold": ["C0011065", "C0079221", "C0282124", "C0376297"], "llm_pick": 1, "llm_pred": "C4049210"}
+{"mention": "SJS type 2", "gold": ["C0796176"], "llm_pick": 0, "llm_pred": null}
+{"mention": "SWS", "gold": ["C0796176"], "llm_pick": 1, "llm_pred": "C0038505"}
+{"mention": "SJS", "gold": ["C0013366", "C0025237", "C0026760", "C0029422", "C0036391", "C0038015", "C0432272", "C3541456", "C4551479"], "llm_pick": 0, "llm_pred": null}
+{"mention": "SWS", "gold": ["C0796176"], "llm_pick": 1, "llm_pred": "C0038505"}
+{"mention": "rối loạn thần kinh cơ", "gold": ["C0002735", "C0027868", "C0751381"], "llm_pick": 1, "llm_pred": "C0027868"}
+{"mention": "co cứng khớp bẩm sinh", "gold": ["C0009917"], "llm_pick": 1, "llm_pred": "C0332878"}
+{"mention": "nhiệt cao", "gold": ["C0015967"], "llm_pick": 3, "llm_pred": "C0015967"}
+{"mention": "dị tật xương dạng campomelic-metaphyseal", "gold": ["C1861922", "C1861923"], "llm_pick": 1, "llm_pred": "C0795693"}
+{"mention": "loạn sản xương", "gold": ["C0005941"], "llm_pick": 3, "llm_pred": "C0410528"}
+{"mention": "SJS type 2", "gold": ["C0796176"], "llm_pick": 0, "llm_pred": null}
+{"mention": "SWS", "gold": ["C0796176"], "llm_pick": 1, "llm_pred": "C0038505"}
+{"mention": "SWS", "gold": ["C0796176"], "llm_pick": 1, "llm_pred": "C0038505"}
+{"mention": "SJS type 2", "gold": ["C0796176"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư vú / buồng trứng", "gold": ["C0677776"], "llm_pick": 10, "llm_pred": "C0677776"}
+{"mention": "ung thư võng mạc nội sọ lạc chỗ", "gold": ["C0035335", "C0751483", "C0751484", "C5779888", "C5940808", "C5940809"], "llm_pick": 10, "llm_pred": "C0278719"}
+{"mention": "ung thư võng mạc nội sọ lạc chỗ", "gold": ["C0035335", "C0751483", "C0751484", "C5779888", "C5940808", "C5940809"], "llm_pick": 10, "llm_pred": "C0278719"}
+{"mention": "khối u tuyến tùng và võng mạc", "gold": ["C0024622", "C0031941", "C0205898", "C0524801", "C0917890", "C1527228"], "llm_pick": 1, "llm_pred": "C0349621"}
+{"mention": "khối u võng mạc và khối u tuyến tùng", "gold": ["C0024622", "C0031941", "C0205898", "C0524801", "C0917890", "C1527228"], "llm_pick": 1, "llm_pred": "C0349621"}
+{"mention": "ung thư võng mạc", "gold": ["C0035335", "C0751483", "C0751484", "C5779888", "C5940808", "C5940809"], "llm_pick": 1, "llm_pred": "C0035335"}
+{"mention": "tiêu chảy chloride bẩm sinh", "gold": ["C0267662"], "llm_pick": 7, "llm_pred": "C0267662"}
+{"mention": "CLD", "gold": ["C0267662"], "llm_pick": 0, "llm_pred": null}
+{"mention": "Tiêu chảy chloride bẩm sinh", "gold": ["C0267662"], "llm_pick": 4, "llm_pred": "C0267662"}
+{"mention": "CLD", "gold": ["C0267662"], "llm_pick": 0, "llm_pred": null}
+{"mention": "CLD", "gold": ["C0267662"], "llm_pick": 0, "llm_pred": null}
+{"mention": "CLD", "gold": ["C0267662"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hội chứng Angelman", "gold": ["C0162635"], "llm_pick": 1, "llm_pred": "C0162635"}
+{"mention": "Hội chứng Angelman", "gold": ["C0162635"], "llm_pick": 1, "llm_pred": "C0162635"}
+{"mention": "AS", "gold": ["C0162635"], "llm_pick": 0, "llm_pred": null}
+{"mention": "đơn bội từ một bên", "gold": ["C0949628", "C0969675", "C0969676"], "llm_pick": 0, "llm_pred": null}
+{"mention": "UPD", "gold": ["C0949628", "C0969675", "C0969676"], "llm_pick": 0, "llm_pred": null}
+{"mention": "AS", "gold": ["C0162635"], "llm_pick": 0, "llm_pred": null}
+{"mention": "AS", "gold": ["C0162635"], "llm_pick": 0, "llm_pred": null}
+{"mention": "AS", "gold": ["C0162635"], "llm_pick": 0, "llm_pred": null}
+{"mention": "AS", "gold": ["C0162635"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh di truyền", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 1, "llm_pred": "C0019247"}
+{"mention": "bệnh cơ tim phì đại", "gold": ["C0007194", "C4551472"], "llm_pick": 1, "llm_pred": "C0007194"}
+{"mention": "thiếu hụt acyl-coenzyme A dehydrogenase chuỗi rất dài", "gold": ["C0342784", "C3887523"], "llm_pick": 1, "llm_pred": "C3887523"}
+{"mention": "Thiếu hụt acyl-coenzyme A dehydrogenase chuỗi rất dài ( VLCAD )", "gold": ["C0342784", "C3887523"], "llm_pick": 1, "llm_pred": "C3887523"}
+{"mention": "thiếu hụt VLCAD", "gold": ["C0342784", "C3887523"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh cơ tim phì đại", "gold": ["C0007194", "C4551472"], "llm_pick": 1, "llm_pred": "C0007194"}
+{"mention": "tăng kích thước gan", "gold": ["C0019209"], "llm_pick": 4, "llm_pred": "C0019209"}
+{"mention": "bệnh não", "gold": ["C0006111", "C0085584"], "llm_pick": 2, "llm_pred": "C0085584"}
+{"mention": "giảm trương lực cơ", "gold": ["C0026825", "C0026827", "C0427201", "C0427202", "C0751330", "C2267233"], "llm_pick": 2, "llm_pred": "C0026827"}
+{"mention": "thiếu hụt VLCAD", "gold": ["C0342784", "C3887523"], "llm_pick": 0, "llm_pred": null}
+{"mention": "thiếu hụt VLCAD", "gold": ["C0342784", "C3887523"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh cơ tim", "gold": ["C0033141", "C0036529", "C0878544"], "llm_pick": 2, "llm_pred": "C0878544"}
+{"mention": "chứng teo não - giãn mạch", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh lặn", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 2, "llm_pred": "C0265388"}
+{"mention": "chứng teo não - giãn mạch", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư thận", "gold": ["C0007134", "C0279702", "C1266042", "C1266043", "C1266044", "C1306837"], "llm_pick": 1, "llm_pred": "C1378703"}
+{"mention": "von Hippel-Lindau", "gold": ["C0019562"], "llm_pick": 3, "llm_pred": "C1319298"}
+{"mention": "von Hippel-Lindau", "gold": ["C0019562"], "llm_pick": 3, "llm_pred": "C1319298"}
+{"mention": "VHL", "gold": ["C0019562"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư thận", "gold": ["C0007134", "C0279702", "C1266042", "C1266043", "C1266044", "C1306837"], "llm_pick": 1, "llm_pred": "C1378703"}
+{"mention": "VHL", "gold": ["C0019562"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư tế bào thận", "gold": ["C0007134", "C0279702", "C1266042", "C1266043", "C1266044", "C1306837"], "llm_pick": 1, "llm_pred": "C0007134"}
+{"mention": "VHL", "gold": ["C0019562"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "rối loạn tích luỹ lysosome lặn trên nhiễm sắc thể thường", "gold": ["C0085078"], "llm_pick": 1, "llm_pred": "C0265388"}
+{"mention": "khuyết tật di truyền", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 2, "llm_pred": "C0950123"}
+{"mention": "gangliosidosis G ( M 2 ) cấp tính dưới cấp", "gold": ["C0268274"], "llm_pick": 0, "llm_pred": null}
+{"mention": "trẻ em của G ( M 2 ) gangliosidosis , Type 1", "gold": ["C0268274"], "llm_pick": 3, "llm_pred": "C0268278"}
+{"mention": "gangliosidosis G ( M 2 )", "gold": ["C0268274"], "llm_pick": 3, "llm_pred": "C0268276"}
+{"mention": "loạn dưỡng cơ co cứng", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 1, "llm_pred": "C0027126"}
+{"mention": "Loạn dưỡng cơ co cứng", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 1, "llm_pred": "C0027126"}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "rối loạn cơ", "gold": ["C0026848"], "llm_pick": 5, "llm_pred": "C0026848"}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "loạn dưỡng cơ Duchenne", "gold": ["C0013264", "C0917713", "C3542021"], "llm_pick": 1, "llm_pred": "C0013264"}
+{"mention": "bệnh cơ tim giãn di truyền liên kết nhiễm sắc thể X", "gold": ["C0007193", "C1449563", "C5979868"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh cơ tim giãn di truyền liên kết nhiễm sắc thể X", "gold": ["C0007193", "C1449563", "C5979868"], "llm_pick": 0, "llm_pred": null}
+{"mention": "XLDCM", "gold": ["C0007193", "C1449563", "C5979868"], "llm_pick": 0, "llm_pred": null}
+{"mention": "XLDCM", "gold": ["C0007193", "C1449563", "C5979868"], "llm_pick": 0, "llm_pred": null}
+{"mention": "trạng thái trội trên nhiễm sắc thể thường", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 1, "llm_pred": "C0265385"}
+{"mention": "hội chứng đóng sớm sọ", "gold": ["C0010278", "C0030044", "C0221356", "C0265535", "C0432123", "C1833340", "C1860819", "C2931150", "C4551902"], "llm_pick": 2, "llm_pred": "C0010278"}
+{"mention": "dị tật chi", "gold": ["C0206762"], "llm_pick": 3, "llm_pred": "C0206762"}
+{"mention": "dính khớp vành", "gold": ["C0010278", "C0030044", "C0221356", "C0265535", "C0432123", "C1833340", "C1860819", "C2931150", "C4551902"], "llm_pick": 6, "llm_pred": "C1856266"}
+{"mention": "đầu ngắn", "gold": ["C0010278", "C0030044", "C0221356", "C0265535", "C0432123", "C1833340", "C1860819", "C2931150", "C4551902"], "llm_pick": 1, "llm_pred": "C0221356"}
+{"mention": "không đối xứng mặt", "gold": ["C1306710"], "llm_pick": 1, "llm_pred": "C1306710"}
+{"mention": "sa mi", "gold": ["C0005745"], "llm_pick": 2, "llm_pred": "C0033377"}
+{"mention": "lồi mắt", "gold": ["C0020534"], "llm_pick": 1, "llm_pred": "C0015300"}
+{"mention": "ngón cái rộng", "gold": ["C0016508"], "llm_pick": 3, "llm_pred": "C0426891"}
+{"mention": "tình trạng hợp sớm sọ", "gold": ["C0010278", "C0030044", "C0221356", "C0265535", "C0432123", "C1833340", "C1860819", "C2931150", "C4551902"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư tuyến tiền liệt", "gold": ["C0033578", "C0376358"], "llm_pick": 2, "llm_pred": "C0033578"}
+{"mention": "Ung thư tuyến tiền liệt sporadic", "gold": ["C0033578", "C0376358"], "llm_pick": 8, "llm_pred": "C0033578"}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "ung thư tuyến tiền liệt sporadic", "gold": ["C0033578", "C0376358"], "llm_pick": 2, "llm_pred": "C0033578"}
+{"mention": "u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "ung thư tuyến tiền liệt", "gold": ["C0033578", "C0376358"], "llm_pick": 2, "llm_pred": "C0033578"}
+{"mention": "khối u tuyến tiền liệt", "gold": ["C0033578", "C0376358"], "llm_pick": 1, "llm_pred": "C0033578"}
+{"mention": "bệnh tích luỹ lysosome lặn thường nhiễm", "gold": ["C0085078"], "llm_pick": 1, "llm_pred": "C0085078"}
+{"mention": "khuyết tật di truyền", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 2, "llm_pred": "C0950123"}
+{"mention": "loạn dưỡng cơ cơ năng", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 6, "llm_pred": "C0027126"}
+{"mention": "loạn dưỡng cơ cơ năng", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 6, "llm_pred": "C0027126"}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "u hắc tố", "gold": ["C0025202"], "llm_pick": 1, "llm_pred": "C0025202"}
+{"mention": "U Hắc Tố Gia Đình", "gold": ["C0025202"], "llm_pick": 0, "llm_pred": null}
+{"mention": "u hắc tố", "gold": ["C0025202"], "llm_pick": 1, "llm_pred": "C0025202"}
+{"mention": "u hắc tố", "gold": ["C0025202"], "llm_pick": 1, "llm_pred": "C0025202"}
+{"mention": "u hắc tố gia đình", "gold": ["C0025202"], "llm_pick": 2, "llm_pred": "C2314896"}
+{"mention": "u hắc tố", "gold": ["C0025202"], "llm_pick": 1, "llm_pred": "C0025202"}
+{"mention": "rối loạn chức năng thần kinh", "gold": ["C0027765"], "llm_pick": 1, "llm_pred": "C0751377"}
+{"mention": "bệnh nhiễm trùng", "gold": ["C0009450"], "llm_pick": 1, "llm_pred": "C3714514"}
+{"mention": "HC", "gold": ["C0162531"], "llm_pick": 0, "llm_pred": null}
+{"mention": "HC", "gold": ["C0162531"], "llm_pick": 0, "llm_pred": null}
+{"mention": "khuyết tật gen", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 4, "llm_pred": "C1517478"}
+{"mention": "chứng thiếu haptoglobin", "gold": ["C0002871"], "llm_pick": 0, "llm_pred": null}
+{"mention": "chứng thiếu haptoglobin", "gold": ["C0002871"], "llm_pick": 0, "llm_pred": null}
+{"mention": "thiếu haptoglobin", "gold": ["C0002871"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hạ haptoglobin máu", "gold": ["C0002871"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hạ haptoglobin máu", "gold": ["C0002871"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hạ haptoglobin máu", "gold": ["C0002871"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh thiếu haptoglobin", "gold": ["C0002871"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hạ haptoglobin máu", "gold": ["C0002871"], "llm_pick": 0, "llm_pred": null}
+{"mention": "đa polyp tuyến tính đại tràng thể nhẹ", "gold": ["C2674616"], "llm_pick": 5, "llm_pred": "C6025083"}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "đa polyp tuyến tính đại tràng thể nhẹ", "gold": ["C2674616"], "llm_pick": 5, "llm_pred": "C6025083"}
+{"mention": "AAPC", "gold": ["C2674616"], "llm_pick": 0, "llm_pred": null}
+{"mention": "đa polyp tuyến tính đại tràng gia đình", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 3, "llm_pred": "C0032580"}
+{"mention": "FAP", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "AAPC", "gold": ["C2674616"], "llm_pick": 0, "llm_pred": null}
+{"mention": "polyp tuyến tính đại tràng", "gold": ["C0206677"], "llm_pick": 1, "llm_pred": "C0850572"}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "AAPC", "gold": ["C2674616"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "AAPC", "gold": ["C2674616"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "u tuyến đại trực tràng", "gold": ["C0206677"], "llm_pick": 2, "llm_pred": "C1302401"}
+{"mention": "u tuyến", "gold": ["C0001430", "C0205646", "C0205647", "C0205648", "C0205649", "C0205650", "C1336751"], "llm_pick": 3, "llm_pred": "C0001430"}
+{"mention": "AAPC", "gold": ["C2674616"], "llm_pick": 0, "llm_pred": null}
+{"mention": "u tuyến đại trực tràng", "gold": ["C0206677"], "llm_pick": 2, "llm_pred": "C1302401"}
+{"mention": "polyp trực tràng", "gold": ["C0032584"], "llm_pick": 1, "llm_pred": "C0034887"}
+{"mention": "u desmoid", "gold": ["C0079218", "C5886870"], "llm_pick": 0, "llm_pred": null}
+{"mention": "AAPC", "gold": ["C2674616"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "FAP", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "u đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 1, "llm_pred": "C0009404"}
+{"mention": "Đa polyp tuyến tính gia đình", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 1, "llm_pred": "C0032580"}
+{"mention": "FAP", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh di truyền trội trên nhiễm sắc thể thường", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 2, "llm_pred": "C3899989"}
+{"mention": "u tuyến và ung thư đại trực tràng", "gold": ["C0009402", "C0009404", "C0206677"], "llm_pick": 1, "llm_pred": "C6025095"}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "FAP", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "đa polyp tuyến tính đại tràng giảm nhẹ", "gold": ["C2674616"], "llm_pick": 8, "llm_pred": "C6025083"}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "đa polyp tuyến tính đại tràng giảm nhẹ", "gold": ["C2674616"], "llm_pick": 8, "llm_pred": "C6025083"}
+{"mention": "u tuyến đại trực tràng", "gold": ["C0001430", "C0205646", "C0205647", "C0205648", "C0205649", "C0205650", "C1336751"], "llm_pick": 2, "llm_pred": "C1302401"}
+{"mention": "FAP", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "u tuyến", "gold": ["C0001430", "C0205646", "C0205647", "C0205648", "C0205649", "C0205650", "C1336751"], "llm_pick": 3, "llm_pred": "C0001430"}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "u đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 1, "llm_pred": "C0009404"}
+{"mention": "u tuyến", "gold": ["C0001430", "C0205646", "C0205647", "C0205648", "C0205649", "C0205650", "C1336751"], "llm_pick": 3, "llm_pred": "C0001430"}
+{"mention": "u tuyến và / hoặc ung thư đại trực tràng", "gold": ["C0009402", "C0009404", "C0206677"], "llm_pick": 10, "llm_pred": "C0009402"}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "u tuyến và ung thư đại trực tràng", "gold": ["C0009402", "C0009404", "C0206677"], "llm_pick": 1, "llm_pred": "C6025095"}
+{"mention": "FAP", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "hemochromatosis", "gold": ["C0018995", "C0392514"], "llm_pick": 3, "llm_pred": "C0392514"}
+{"mention": "Hemochromatosis", "gold": ["C0018995", "C0392514"], "llm_pick": 4, "llm_pred": "C0392514"}
+{"mention": "rối loạn chuyển hoá sắt di truyền", "gold": ["C0012715"], "llm_pick": 1, "llm_pred": "C0012715"}
+{"mention": "tăng tích luỹ sắt", "gold": ["C0282193"], "llm_pick": 1, "llm_pred": "C0282193"}
+{"mention": "tử vong sớm", "gold": ["C0011065", "C0079221", "C0282124", "C0376297"], "llm_pick": 7, "llm_pred": "C0011065"}
+{"mention": "hemochromatosis", "gold": ["C0018995", "C0392514"], "llm_pick": 3, "llm_pred": "C0392514"}
+{"mention": "hemochromatosis", "gold": ["C0018995", "C0392514"], "llm_pick": 3, "llm_pred": "C0392514"}
+{"mention": "ung thư vú và buồng trứng", "gold": ["C0677776"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh von Willebrand", "gold": ["C0042974", "C1848525"], "llm_pick": 1, "llm_pred": "C0042974"}
+{"mention": "huyết khối", "gold": ["C0040053", "C0087086", "C1963943"], "llm_pick": 1, "llm_pred": "C0040053"}
+{"mention": "bệnh von Willebrand", "gold": ["C0042974", "C1848525"], "llm_pick": 1, "llm_pred": "C0042974"}
+{"mention": "kháng nguyên von Willebrand", "gold": ["C0042974", "C1848525"], "llm_pick": 1, "llm_pred": "C1318684"}
+{"mention": "Huyết khối", "gold": ["C0040053", "C0087086", "C1963943"], "llm_pick": 1, "llm_pred": "C0040053"}
+{"mention": "tổn thương mạch máu", "gold": ["C0178324"], "llm_pick": 1, "llm_pred": "C0178324"}
+{"mention": "bệnh von Willebrand", "gold": ["C0042974", "C1848525"], "llm_pick": 1, "llm_pred": "C0042974"}
+{"mention": "von Hippel-Lindau", "gold": ["C0019562"], "llm_pick": 3, "llm_pred": "C1319298"}
+{"mention": "von Hippel-Lindau ( VHL )", "gold": ["C0019562"], "llm_pick": 4, "llm_pred": "C1319298"}
+{"mention": "hội chứng ung thư VHL", "gold": ["C0019562"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư thận tế bào sáng sporadic", "gold": ["C0007134", "C0279702", "C1266042", "C1266043", "C1266044", "C1306837"], "llm_pick": 8, "llm_pred": "C5788572"}
+{"mention": "RCC", "gold": ["C0007134", "C0279702", "C1266042", "C1266043", "C1266044", "C1306837"], "llm_pick": 1, "llm_pred": "C4287406"}
+{"mention": "u mạch máu nội sọ", "gold": ["C0206734", "C0751692"], "llm_pick": 2, "llm_pred": "C0154050"}
+{"mention": "RCC", "gold": ["C0007134", "C0279702", "C1266042", "C1266043", "C1266044", "C1306837"], "llm_pick": 1, "llm_pred": "C4287406"}
+{"mention": "VHL", "gold": ["C0019562"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "VHL", "gold": ["C0019562"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư thận tế bào sáng ( RCC )", "gold": ["C0007134", "C0279702", "C1266042", "C1266043", "C1266044", "C1306837"], "llm_pick": 1, "llm_pred": "C0007134"}
+{"mention": "RCC", "gold": ["C0007134", "C0279702", "C1266042", "C1266043", "C1266044", "C1306837"], "llm_pick": 1, "llm_pred": "C4287406"}
+{"mention": "VHL", "gold": ["C0019562"], "llm_pick": 0, "llm_pred": null}
+{"mention": "VHL", "gold": ["C0019562"], "llm_pick": 0, "llm_pred": null}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "VHL", "gold": ["C0019562"], "llm_pick": 0, "llm_pred": null}
+{"mention": "VHL", "gold": ["C0019562"], "llm_pick": 0, "llm_pred": null}
+{"mention": "u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "viêm màng não do não cầu khuẩn", "gold": ["C0025294", "C1135745", "C1135746", "C1135747", "C1136209", "C1136210"], "llm_pick": 2, "llm_pred": "C0025294"}
+{"mention": "thiếu hụt bổ thể", "gold": ["C0003257", "C0021051"], "llm_pick": 1, "llm_pred": "C0272242"}
+{"mention": "HUS", "gold": ["C0019061"], "llm_pick": 6, "llm_pred": "C2931788"}
+{"mention": "HUS", "gold": ["C0019061"], "llm_pick": 6, "llm_pred": "C2931788"}
+{"mention": "ung thư vú và buồng trứng", "gold": ["C0677776"], "llm_pick": 0, "llm_pred": null}
+{"mention": "chống u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 4, "llm_pred": "C1519692"}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "rung thất vô căn", "gold": ["C0340493"], "llm_pick": 1, "llm_pred": "C4510132"}
+{"mention": "Rung thất", "gold": ["C0042510"], "llm_pick": 1, "llm_pred": "C0042510"}
+{"mention": "rung thất vô căn", "gold": ["C0340493"], "llm_pick": 1, "llm_pred": "C4510132"}
+{"mention": "IVF", "gold": ["C0340493"], "llm_pick": 0, "llm_pred": null}
+{"mention": "IVF", "gold": ["C0340493"], "llm_pick": 0, "llm_pred": null}
+{"mention": "cái chết đột ngột", "gold": ["C0011071"], "llm_pick": 1, "llm_pred": "C0011071"}
+{"mention": "IVF", "gold": ["C0340493"], "llm_pick": 0, "llm_pred": null}
+{"mention": "IVF", "gold": ["C0340493"], "llm_pick": 0, "llm_pred": null}
+{"mention": "IVF", "gold": ["C0340493"], "llm_pick": 0, "llm_pred": null}
+{"mention": "IVF", "gold": ["C0340493"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "u tân sinh", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 9, "llm_pred": "C0027651"}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "viêm cột sống dính khớp", "gold": ["C0038013"], "llm_pick": 1, "llm_pred": "C0038013"}
+{"mention": "viêm cột sống dính khớp", "gold": ["C0038013"], "llm_pick": 1, "llm_pred": "C0038013"}
+{"mention": "AS", "gold": ["C0038013"], "llm_pick": 0, "llm_pred": null}
+{"mention": "AS", "gold": ["C0038013"], "llm_pick": 0, "llm_pred": null}
+{"mention": "Bệnh Thấp", "gold": ["C0035435"], "llm_pick": 1, "llm_pred": "C0409579"}
+{"mention": "AS", "gold": ["C0038013"], "llm_pick": 0, "llm_pred": null}
+{"mention": "AS", "gold": ["C0038013"], "llm_pick": 0, "llm_pred": null}
+{"mention": "AS", "gold": ["C0038013"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "đa polyp tuyến di truyền", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 2, "llm_pred": "C0032580"}
+{"mention": "FAP", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "rối loạn trội trên nhiễm sắc thể thường", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 1, "llm_pred": "C0265385"}
+{"mention": "polyp", "gold": ["C0032584"], "llm_pick": 9, "llm_pred": "C0021846"}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "CRC", "gold": ["C0009402", "C0009404"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "CRC", "gold": ["C0009402", "C0009404"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "ung thư đại trực tràng , vú và các loại ung thư khác", "gold": ["C0006142", "C0006826", "C0009402", "C0009404", "C0027651", "C0086692", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 6, "llm_pred": "C0009402"}
+{"mention": "hemochromatosis", "gold": ["C0018995", "C0392514"], "llm_pick": 1, "llm_pred": "C0018995"}
+{"mention": "hemochromatosis di truyền", "gold": ["C0018995", "C0392514"], "llm_pick": 1, "llm_pred": "C0392514"}
+{"mention": "hemochromatosis di truyền", "gold": ["C0018995", "C0392514"], "llm_pick": 1, "llm_pred": "C0392514"}
+{"mention": "bong bóng biểu bì lành tính teo toàn thân", "gold": ["C0079297", "C0079301", "C0079683"], "llm_pick": 1, "llm_pred": "C0079299"}
+{"mention": "bong bóng biểu bì lành tính teo toàn thân", "gold": ["C0079297", "C0079301", "C0079683"], "llm_pick": 1, "llm_pred": "C0079299"}
+{"mention": "loạn dưỡng cơ co cứng", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 1, "llm_pred": "C0027126"}
+{"mention": "loạn dưỡng cơ co cứng", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 1, "llm_pred": "C0027126"}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "loạn dưỡng cơ cơ năng", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 6, "llm_pred": "C0027126"}
+{"mention": "Polyp đại trực tràng di truyền", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 6, "llm_pred": "C0009376"}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "khối u đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 1, "llm_pred": "C0009404"}
+{"mention": "hội chứng polyp tuyến di truyền gia đình", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 3, "llm_pred": "C0032580"}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "APC", "gold": ["C0032580", "C2713442", "C2713443"], "llm_pick": 0, "llm_pred": null}
+{"mention": "polyp tuyến", "gold": ["C0206677"], "llm_pick": 1, "llm_pred": "C0206677"}
+{"mention": "ung thư đại trực tràng ,", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "u tân sinh đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 2, "llm_pred": "C0009404"}
+{"mention": "u tuyến", "gold": ["C0001430", "C0205646", "C0205647", "C0205648", "C0205649", "C0205650", "C1336751"], "llm_pick": 3, "llm_pred": "C0001430"}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "u tuyến", "gold": ["C0001430", "C0205646", "C0205647", "C0205648", "C0205649", "C0205650", "C1336751"], "llm_pick": 3, "llm_pred": "C0001430"}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "ung thư đại trực tràng", "gold": ["C0009402", "C0009404"], "llm_pick": 3, "llm_pred": "C0009402"}
+{"mention": "ung thư đại trực tràng không đa polyp di truyền", "gold": ["C0009405", "C1333990", "C2936783", "C4552100"], "llm_pick": 1, "llm_pred": "C1333990"}
+{"mention": "u ác tính huyết học", "gold": ["C0376544", "C0376545"], "llm_pick": 3, "llm_pred": "C0376545"}
+{"mention": "bệnh u thần kinh sợi type 1", "gold": ["C0027831", "C0553586"], "llm_pick": 1, "llm_pred": "C0027831"}
+{"mention": "NF 1", "gold": ["C0027831", "C0553586"], "llm_pick": 0, "llm_pred": null}
+{"mention": "suy giảm nhận thức", "gold": ["C0009241", "C0029947"], "llm_pick": 2, "llm_pred": "C1839000"}
+{"mention": "loạn dưỡng cơ Duchenne", "gold": ["C0013264", "C0917713", "C3542021"], "llm_pick": 1, "llm_pred": "C0013264"}
+{"mention": "loạn dưỡng cơ Duchenne", "gold": ["C0013264", "C0917713", "C3542021"], "llm_pick": 1, "llm_pred": "C0013264"}
+{"mention": "DMD", "gold": ["C0013264", "C0917713", "C3542021"], "llm_pick": 0, "llm_pred": null}
+{"mention": "suy giảm nhận thức", "gold": ["C0009241", "C0029947"], "llm_pick": 2, "llm_pred": "C1839000"}
+{"mention": "DMD", "gold": ["C0013264", "C0917713", "C3542021"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DMD", "gold": ["C0013264", "C0917713", "C3542021"], "llm_pick": 0, "llm_pred": null}
+{"mention": "suy giảm nhận thức", "gold": ["C0009241", "C0029947"], "llm_pick": 2, "llm_pred": "C1839000"}
+{"mention": "rối loạn chức năng não", "gold": ["C0006111", "C0085584"], "llm_pick": 1, "llm_pred": "C0262405"}
+{"mention": "DMD", "gold": ["C0013264", "C0917713", "C3542021"], "llm_pick": 0, "llm_pred": null}
+{"mention": "suy giảm nhận thức", "gold": ["C0009241", "C0029947"], "llm_pick": 2, "llm_pred": "C1839000"}
+{"mention": "DMD", "gold": ["C0013264", "C0917713", "C3542021"], "llm_pick": 0, "llm_pred": null}
+{"mention": "BPAD", "gold": ["C0005586", "C0005587", "C0024713", "C0236788", "C5214604"], "llm_pick": 0, "llm_pred": null}
+{"mention": "BPAD", "gold": ["C0005586", "C0005587", "C0024713", "C0236788", "C5214604"], "llm_pick": 0, "llm_pred": null}
+{"mention": "BPAD", "gold": ["C0005586", "C0005587", "C0024713", "C0236788", "C5214604"], "llm_pick": 0, "llm_pred": null}
+{"mention": "rối loạn di truyền", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 1, "llm_pred": "C0019247"}
+{"mention": "rối loạn tâm thần", "gold": ["C0004930", "C0004936", "C0376338", "C4046029"], "llm_pick": 1, "llm_pred": "C0004936"}
+{"mention": "BPAD", "gold": ["C0005586", "C0005587", "C0024713", "C0236788", "C5214604"], "llm_pick": 0, "llm_pred": null}
+{"mention": "BPAD", "gold": ["C0005586", "C0005587", "C0024713", "C0236788", "C5214604"], "llm_pick": 0, "llm_pred": null}
+{"mention": "rối loạn cảm xúc", "gold": ["C0525045"], "llm_pick": 2, "llm_pred": "C0302847"}
+{"mention": "lupus ban đỏ hệ thống", "gold": ["C0024141", "C0242380"], "llm_pick": 2, "llm_pred": "C0024141"}
+{"mention": "viêm cầu thận màng", "gold": ["C0017658", "C1704377"], "llm_pick": 1, "llm_pred": "C0017665"}
+{"mention": "viêm mạch", "gold": ["C0042384"], "llm_pick": 1, "llm_pred": "C0042384"}
+{"mention": "viêm khớp", "gold": ["C0003864", "C0162323", "C3892044"], "llm_pick": 1, "llm_pred": "C0003864"}
+{"mention": "nhiễm khuẩn", "gold": ["C0004623"], "llm_pick": 1, "llm_pred": "C3714514"}
+{"mention": "nhiễm khuẩn mủ", "gold": ["C3714514"], "llm_pick": 1, "llm_pred": "C0858906"}
+{"mention": "ataxia-telangiectasia", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ataxia-telangiectasia", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hội chứng lặn liên kết nhiễm sắc thể thường", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 2, "llm_pred": "C0265388"}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0006826"}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "A-T", "gold": ["C0004135"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư gia đình và sporadic", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 0, "llm_pred": null}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "loạn dưỡng thần kinh bạch chất metachromatic", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 6, "llm_pred": "C0023520"}
+{"mention": "Thiếu hụt hoạt tính enzyme arylsulfatase A", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 1, "llm_pred": "C2713319"}
+{"mention": "loạn dưỡng thần kinh bạch chất metachromatic", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 6, "llm_pred": "C0023520"}
+{"mention": "MLD", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 0, "llm_pred": null}
+{"mention": "MLD", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 0, "llm_pred": null}
+{"mention": "MLD", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 0, "llm_pred": null}
+{"mention": "MLD", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 0, "llm_pred": null}
+{"mention": "Bệnh bạch tạng da", "gold": ["C0080024", "C5848166", "C5890906"], "llm_pick": 5, "llm_pred": "C0042900"}
+{"mention": "điếc", "gold": ["C0011052", "C0011053", "C0086395", "C0151585", "C0581883", "C0751068", "C4082305"], "llm_pick": 2, "llm_pred": "C0011053"}
+{"mention": "bệnh bạch tạng da", "gold": ["C0080024", "C5848166", "C5890906"], "llm_pick": 5, "llm_pred": "C2874230"}
+{"mention": "điếc thần kinh cảm giác", "gold": ["C0018784", "C1691779"], "llm_pick": 2, "llm_pred": "C0018784"}
+{"mention": "điếc", "gold": ["C0011052", "C0011053", "C0086395", "C0151585", "C0581883", "C0751068", "C4082305"], "llm_pick": 2, "llm_pred": "C0011053"}
+{"mention": "bệnh bạch tạng mảng", "gold": ["C0080024", "C5848166", "C5890906"], "llm_pick": 1, "llm_pred": "C0001916"}
+{"mention": "điếc thần kinh", "gold": ["C0018784", "C1691779"], "llm_pick": 1, "llm_pred": "C0018784"}
+{"mention": "chứng bạch tạng da", "gold": ["C0080024", "C5848166", "C5890906"], "llm_pick": 2, "llm_pred": "C0001916"}
+{"mention": "chứng bạch tạng da", "gold": ["C0080024", "C5848166", "C5890906"], "llm_pick": 2, "llm_pred": "C0001916"}
+{"mention": "hội chứng Waardenburg", "gold": ["C0079661", "C1847800", "C3266898"], "llm_pick": 1, "llm_pred": "C3266898"}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "Ung thư Vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "ung thư vú di truyền", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 3, "llm_pred": "C5238347"}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "Ung thư Vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "ung thư buồng trứng hoặc các loại ung thư khác", "gold": ["C0006826", "C0027651", "C0086692", "C0919267", "C1140680"], "llm_pick": 1, "llm_pred": "C1140680"}
+{"mention": "ung thư vú - buồng trứng", "gold": ["C0677776"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư vú ở nam và nữ", "gold": ["C0006142", "C0238033", "C0242788", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 5, "llm_pred": "C0006142"}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "ung thư buồng trứng", "gold": ["C0919267", "C1140680"], "llm_pick": 1, "llm_pred": "C1140680"}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "Béo phì", "gold": ["C0028754"], "llm_pick": 6, "llm_pred": "C4013980"}
+{"mention": "suy thượng thận", "gold": ["C0001623"], "llm_pick": 2, "llm_pred": "C0001623"}
+{"mention": "thiếu ACTH", "gold": ["C0342388"], "llm_pick": 7, "llm_pred": "C0342388"}
+{"mention": "béo phì", "gold": ["C0028754"], "llm_pick": 1, "llm_pred": "C0028754"}
+{"mention": "béo phì", "gold": ["C0028754"], "llm_pick": 1, "llm_pred": "C0028754"}
+{"mention": "béo phì", "gold": ["C0028754"], "llm_pick": 1, "llm_pred": "C0028754"}
+{"mention": "thiếu ACTH", "gold": ["C0342388"], "llm_pick": 7, "llm_pred": "C0342388"}
+{"mention": "khiếm khuyết di truyền", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 1, "llm_pred": "C0950123"}
+{"mention": "rối loạn nội tiết đơn gen", "gold": ["C0014130"], "llm_pick": 0, "llm_pred": null}
+{"mention": "béo phì", "gold": ["C0028754"], "llm_pick": 1, "llm_pred": "C0028754"}
+{"mention": "thiếu chức năng tuyến thượng thận", "gold": ["C0001623"], "llm_pick": 2, "llm_pred": "C0001623"}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "ung thư tuỵ", "gold": ["C0030297", "C0235974", "C0346647", "C5779842"], "llm_pick": 2, "llm_pred": "C0346647"}
+{"mention": "Chậm phát triển", "gold": ["C0015934"], "llm_pick": 4, "llm_pred": "C0456070"}
+{"mention": "thiếu sót tạo ba lá", "gold": ["C0012634"], "llm_pick": 0, "llm_pred": null}
+{"mention": "thiếu sót tạo mầm", "gold": ["C0012634"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bạch biến não metachromatic", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bạch biến não metachromatic", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 0, "llm_pred": null}
+{"mention": "MLD", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 0, "llm_pred": null}
+{"mention": "MLD", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 0, "llm_pred": null}
+{"mention": "MLD", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 0, "llm_pred": null}
+{"mention": "MLD", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 0, "llm_pred": null}
+{"mention": "MLD", "gold": ["C0023522", "C0751276", "C0751278", "C0751279", "C2713319"], "llm_pick": 0, "llm_pred": null}
+{"mention": "u hắc tố", "gold": ["C0025202"], "llm_pick": 1, "llm_pred": "C0025202"}
+{"mention": "PWS", "gold": ["C0032897", "C0265222"], "llm_pick": 0, "llm_pred": null}
+{"mention": "PWS", "gold": ["C0032897", "C0265222"], "llm_pick": 0, "llm_pred": null}
+{"mention": "PWS", "gold": ["C0032897", "C0265222"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bong bóng biểu bì lành tính teo toàn thân", "gold": ["C0079297", "C0079301", "C0079683"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bong bóng biểu bì lành tính teo toàn thân", "gold": ["C0079297", "C0079301", "C0079683"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bong bóng biểu bì tiếp hợp", "gold": ["C0079297", "C0079301", "C0079683"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bong bóng toàn thân", "gold": ["C0005758"], "llm_pick": 1, "llm_pred": "C2220104"}
+{"mention": "hói tóc từng mảng", "gold": ["C0406458", "C1274706", "C1862862", "C2936778", "C3179487", "C3179488", "C3179489"], "llm_pick": 1, "llm_pred": "C0002171"}
+{"mention": "bất thường răng", "gold": ["C0040427", "C0524730"], "llm_pick": 1, "llm_pred": "C0262444"}
+{"mention": "Sự dễ tổn thương của da", "gold": ["C1858302"], "llm_pick": 1, "llm_pred": "C3805876"}
+{"mention": "bệnh bóng da biểu bì lành tính teo", "gold": ["C0079297", "C0079301", "C0079683"], "llm_pick": 0, "llm_pred": null}
+{"mention": "porphyrin máu di truyền", "gold": ["C0162531"], "llm_pick": 1, "llm_pred": "C0162531"}
+{"mention": "Porphyria máu di truyền", "gold": ["C0162531"], "llm_pick": 5, "llm_pred": "C0162531"}
+{"mention": "HCP", "gold": ["C0162531"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bệnh trội trên nhiễm sắc thể thường", "gold": ["C0019247", "C0037176", "C0950123"], "llm_pick": 1, "llm_pred": "C0265385"}
+{"mention": "thiếu hụt coproporphyrinogen oxidase", "gold": ["C0162531"], "llm_pick": 1, "llm_pred": "C5394632"}
+{"mention": "HCP", "gold": ["C0162531"], "llm_pick": 0, "llm_pred": null}
+{"mention": "khối u một bên", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 9, "llm_pred": "C0027651"}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "hội chứng Denys-Drash", "gold": ["C0950121"], "llm_pick": 1, "llm_pred": "C0950121"}
+{"mention": "DDS", "gold": ["C0950121"], "llm_pick": 0, "llm_pred": null}
+{"mention": "xơ hoá màng đáy lan toả", "gold": ["C0268747", "C3489732"], "llm_pick": 9, "llm_pred": "C0268747"}
+{"mention": "DMS", "gold": ["C0268747", "C3489732"], "llm_pick": 0, "llm_pred": null}
+{"mention": "giả lưỡng tính", "gold": ["C0019269", "C0033804", "C0036875", "C0266362", "C0392697", "C2930618", "C2930619"], "llm_pick": 2, "llm_pred": "C0033804"}
+{"mention": "u Wilms", "gold": ["C0027708", "C2930471"], "llm_pick": 2, "llm_pred": "C0027708"}
+{"mention": "WT", "gold": ["C0027708", "C2930471"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DDS", "gold": ["C0950121"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DMS đơn độc", "gold": ["C0268747", "C3489732"], "llm_pick": 0, "llm_pred": null}
+{"mention": "IDMS", "gold": ["C0268747", "C3489732"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DDS", "gold": ["C0950121"], "llm_pick": 0, "llm_pred": null}
+{"mention": "bất thường tiết niệu sinh dục", "gold": ["C0042063"], "llm_pick": 0, "llm_pred": null}
+{"mention": "WT", "gold": ["C0027708", "C2930471"], "llm_pick": 0, "llm_pred": null}
+{"mention": "IDMS", "gold": ["C0268747", "C3489732"], "llm_pick": 0, "llm_pred": null}
+{"mention": "IDMS", "gold": ["C0268747", "C3489732"], "llm_pick": 0, "llm_pred": null}
+{"mention": "IDMS", "gold": ["C0268747", "C3489732"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DDS", "gold": ["C0950121"], "llm_pick": 0, "llm_pred": null}
+{"mention": "IDMS", "gold": ["C0268747", "C3489732"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DMS", "gold": ["C0268747", "C3489732"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DMS", "gold": ["C0268747", "C3489732"], "llm_pick": 0, "llm_pred": null}
+{"mention": "cơ dystrophy myotonic bẩm sinh", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 3, "llm_pred": "C0410226"}
+{"mention": "cơ dystrophy myotonic bẩm sinh", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 3, "llm_pred": "C0410226"}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "trí tuệ chậm phát triển", "gold": ["C0025363", "C0917816", "C3161330", "C3714756"], "llm_pick": 2, "llm_pred": "C3714756"}
+{"mention": "yếu cơ", "gold": ["C0151786"], "llm_pick": 2, "llm_pred": "C0151786"}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM bẩm sinh", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM bẩm sinh", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM bẩm sinh", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "DM", "gold": ["C0027126", "C0410226", "C2931689"], "llm_pick": 0, "llm_pred": null}
+{"mention": "hội chứng Angelman", "gold": ["C0162635"], "llm_pick": 1, "llm_pred": "C0162635"}
+{"mention": "đị hợp tử đơn cha mẹ", "gold": ["C0949628", "C0969675", "C0969676"], "llm_pick": 9, "llm_pred": "C0949628"}
+{"mention": "thiếu sót tim", "gold": ["C0018798"], "llm_pick": 0, "llm_pred": null}
+{"mention": "EDMD", "gold": ["C0410189", "C1450051", "C4759774"], "llm_pick": 0, "llm_pred": null}
+{"mention": "EDMD", "gold": ["C0410189", "C1450051", "C4759774"], "llm_pick": 0, "llm_pred": null}
+{"mention": "EDMD", "gold": ["C0410189", "C1450051", "C4759774"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư vú không di truyền", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 5, "llm_pred": "C0006142"}
+{"mention": "khối u", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 1, "llm_pred": "C0027651"}
+{"mention": "ung thư vú và buồng trứng di truyền", "gold": ["C0677776"], "llm_pick": 2, "llm_pred": "C0677776"}
+{"mention": "ung thư không gia đình", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư sporadic", "gold": ["C0006826", "C0027651", "C0086692"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư vú và buồng trứng không gia đình", "gold": ["C0006142", "C0678222", "C0919267", "C1140680", "C1257931", "C1458155", "C4704874"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư vú", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
+{"mention": "ung thư thuỳ xâm lấn", "gold": ["C0206692"], "llm_pick": 6, "llm_pred": "C0853879"}
+{"mention": "ung thư ống độ thấp", "gold": ["C1176475"], "llm_pick": 0, "llm_pred": null}
+{"mention": "ung thư biểu mô ống", "gold": ["C1176475"], "llm_pick": 2, "llm_pred": "C1176475"}
+{"mention": "ung thư vú sporadic", "gold": ["C0006142", "C0678222", "C1257931", "C1458155", "C4704874"], "llm_pick": 1, "llm_pred": "C0006142"}
