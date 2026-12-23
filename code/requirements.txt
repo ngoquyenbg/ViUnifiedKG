@@ -1,0 +1,16 @@
+torch==2.12.1
+transformers==4.57.6
+tokenizers==0.22.1
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.7.2
+requests==2.32.5
+urllib3==2.5.0
+tqdm==4.68.3
+torch_geometric==2.7.0
+pytorch-crf==0.7.2
+faiss-cpu==1.14.3
+seqeval==1.2.2
+py_vncorenlp==0.1.4
+mwxml==0.3.8
+mwparserfromhell==0.7.2

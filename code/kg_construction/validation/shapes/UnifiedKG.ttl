@@ -1,0 +1,241 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix kg: <http://unifiedkg.org/> .
+@prefix kgS: <http://unifiedkg.org/shapes/> .
+
+# Miền/đối tượng của các quan hệ lâm sàng (cùng quy ước với kg_quality/consistency.py)
+
+kgS:TreatedByDrugDomain a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/treated_by_drug> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/treated_by_drug> ?o .
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Disease> }
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Finding> }
+        }""" ] .
+
+kgS:TreatedByDrugRange a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/treated_by_drug> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/treated_by_drug> ?o .
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Drug> }
+        }""" ] .
+
+kgS:TreatedByProcedureDomain a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/treated_by_procedure> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/treated_by_procedure> ?o .
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Disease> }
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Finding> }
+        }""" ] .
+
+kgS:TreatedByProcedureRange a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/treated_by_procedure> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/treated_by_procedure> ?o .
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/TherapeuticProcedure> }
+        }""" ] .
+
+kgS:ContraindicatedDomain a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/contraindicated_for> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/contraindicated_for> ?o .
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Drug> }
+        }""" ] .
+
+kgS:ContraindicatedRange a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/contraindicated_for> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/contraindicated_for> ?o .
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Disease> }
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Finding> }
+        }""" ] .
+
+kgS:DiagnosedByDomain a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/diagnosed_by> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/diagnosed_by> ?o .
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Disease> }
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Finding> }
+        }""" ] .
+
+kgS:DiagnosedByRange a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/diagnosed_by> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/diagnosed_by> ?o .
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/DiagnosticTest> }
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/TherapeuticProcedure> }
+        }""" ] .
+
+kgS:HasFindingDomain a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/has_finding> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/has_finding> ?o .
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Disease> }
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Finding> }
+        }""" ] .
+
+kgS:HasFindingRange a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/has_finding> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/has_finding> ?o .
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Disease> }
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Finding> }
+        }""" ] .
+
+kgS:AlleviatesDomain a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/alleviates> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/alleviates> ?o .
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Drug> }
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/TherapeuticProcedure> }
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Food> }
+        }""" ] .
+
+kgS:AlleviatesRange a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/alleviates> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/alleviates> ?o .
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Disease> }
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Finding> }
+        }""" ] .
+
+# Mâu thuẫn logic
+
+kgS:TreatedAndContraindicated a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/treated_by_drug> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/treated_by_drug> ?d .
+            ?d <http://unifiedkg.org/contraindicated_for> $this .
+        }""" ] .
+
+kgS:AlleviatesAndContraindicated a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/alleviates> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/alleviates> ?x .
+            $this <http://unifiedkg.org/contraindicated_for> ?x .
+        }""" ] .
+
+kgS:IsaCycle2 a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/is_a> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/is_a> ?o .
+            ?o <http://unifiedkg.org/is_a> $this .
+            FILTER ($this != ?o)
+        }""" ] .
+
+kgS:IsaSelfLoop a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/is_a> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE { $this <http://unifiedkg.org/is_a> $this . }""" ] .
+
+kgS:PartOfCycle2 a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/part_of> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/part_of> ?o .
+            ?o <http://unifiedkg.org/part_of> $this .
+            FILTER ($this != ?o)
+        }""" ] .
+
+# ---- Shape bổ sung theo lược đồ 01/11 (áp dụng cho cả KG cũ và mới) ----
+
+kgS:PartOfDomain a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/part_of> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/part_of> ?o .
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Anatomy> }
+        }""" ] .
+
+kgS:PartOfRange a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/part_of> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/part_of> ?o .
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Anatomy> }
+        }""" ] .
+
+kgS:AffectsDomain a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/affects> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/affects> ?o .
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Disease> }
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Finding> }
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Pathogen> }
+        }""" ] .
+
+kgS:AffectsRange a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/affects> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/affects> ?o .
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Anatomy> }
+        }""" ] .
+
+kgS:CausedByDomain a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/caused_by> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/caused_by> ?o .
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Disease> }
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Finding> }
+        }""" ] .
+
+kgS:CausedByRange a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/caused_by> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/caused_by> ?o .
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Pathogen> }
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Disease> }
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Finding> }
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Drug> }
+        }""" ] .
+
+kgS:HasIngredientDomain a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/has_ingredient> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/has_ingredient> ?o .
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/Drug> }
+        }""" ] .
+
+kgS:HasIngredientRange a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/has_ingredient> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/has_ingredient> ?o .
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Drug> }
+        }""" ] .
+
+kgS:HasProcedureSiteDomain a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/has_procedure_site> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/has_procedure_site> ?o .
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/TherapeuticProcedure> }
+            FILTER NOT EXISTS { $this a <http://unifiedkg.org/DiagnosticTest> }
+        }""" ] .
+
+kgS:HasProcedureSiteRange a sh:NodeShape ; sh:targetClass kg:Resource ;
+    sh:targetQuery "SELECT DISTINCT ?x WHERE { ?x <http://unifiedkg.org/has_procedure_site> ?o }" ;
+    sh:sparql [ sh:select """
+        SELECT ($this AS ?this) WHERE {
+            $this <http://unifiedkg.org/has_procedure_site> ?o .
+            FILTER NOT EXISTS { ?o a <http://unifiedkg.org/Anatomy> }
+        }""" ] .

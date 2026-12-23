@@ -1,0 +1,2432 @@
+[
+{
+"rela": "isa"
+},
+{
+"rela": "has_finding_site"
+},
+{
+"rela": "[REL=PAR]"
+},
+{
+"rela": "inverse_isa"
+},
+{
+"rela": "[REL=RO]"
+},
+{
+"rela": "mapped_to"
+},
+{
+"rela": "[REL=CHD]"
+},
+{
+"rela": "associated_morphology_of"
+},
+{
+"rela": "has_manifestation"
+},
+{
+"rela": "disease_has_associated_anatomic_site"
+},
+{
+"rela": "[REL=RB]"
+},
+{
+"rela": "disease_has_primary_anatomic_site"
+},
+{
+"rela": "has_associated_morphology"
+},
+{
+"rela": "associated_with"
+},
+{
+"rela": "has_causative_agent"
+},
+{
+"rela": "[REL=AQ]"
+},
+{
+"rela": "[REL=RN]"
+},
+{
+"rela": "mapped_from"
+},
+{
+"rela": "possibly_equivalent_to"
+},
+{
+"rela": "method_of"
+},
+{
+"rela": "has_procedure_site"
+},
+{
+"rela": "part_of"
+},
+{
+"rela": "is_interpreted_by"
+},
+{
+"rela": "has_inactive_ingredient"
+},
+{
+"rela": "pathological_process_of"
+},
+{
+"rela": "active_ingredient_of"
+},
+{
+"rela": "has_active_ingredient"
+},
+{
+"rela": "[REL=RQ]"
+},
+{
+"rela": "has_direct_procedure_site"
+},
+{
+"rela": "has_location"
+},
+{
+"rela": "classifies"
+},
+{
+"rela": "is_abnormal_cell_of_disease"
+},
+{
+"rela": "has_ingredient"
+},
+{
+"rela": "disease_may_have_finding"
+},
+{
+"rela": "due_to"
+},
+{
+"rela": "same_as"
+},
+{
+"rela": "is_finding_of_disease"
+},
+{
+"rela": "is_normal_cell_origin_of_disease"
+},
+{
+"rela": "clinically_associated_with"
+},
+{
+"rela": "has_basis_of_strength_substance"
+},
+{
+"rela": "has_pathological_process"
+},
+{
+"rela": "has_precise_active_ingredient"
+},
+{
+"rela": "is_normal_tissue_origin_of_disease"
+},
+{
+"rela": "has_occurrence"
+},
+{
+"rela": "disease_excludes_finding"
+},
+{
+"rela": "manufactured_dose_form_of"
+},
+{
+"rela": "classified_as"
+},
+{
+"rela": "may_be_treated_by"
+},
+{
+"rela": "has_indirect_procedure_site"
+},
+{
+"rela": "was_a"
+},
+{
+"rela": "ingredient_of"
+},
+{
+"rela": "interpretation_of"
+},
+{
+"rela": "has_active_moiety"
+},
+{
+"rela": "replaced_by"
+},
+{
+"rela": "occurs_after"
+},
+{
+"rela": "contraindicated_with_disease"
+},
+{
+"rela": "has_component"
+},
+{
+"rela": "has_dose_form"
+},
+{
+"rela": "definitional_manifestation_of"
+},
+{
+"rela": "has_part"
+},
+{
+"rela": "co-occurs_with"
+},
+{
+"rela": "clinically_similar"
+},
+{
+"rela": "associated_finding_of"
+},
+{
+"rela": "laterality_of"
+},
+{
+"rela": "is_not_normal_cell_origin_of_disease"
+},
+{
+"rela": "entire_anatomy_structure_of"
+},
+{
+"rela": "used_for"
+},
+{
+"rela": "basis_of_strength_substance_of"
+},
+{
+"rela": "precise_active_ingredient_of"
+},
+{
+"rela": "device_used_by"
+},
+{
+"rela": "primary_mapped_to"
+},
+{
+"rela": "disease_may_have_molecular_abnormality"
+},
+{
+"rela": "clinical_course_of"
+},
+{
+"rela": "inverse_was_a"
+},
+{
+"rela": "direct_device_of"
+},
+{
+"rela": "has_direct_substance"
+},
+{
+"rela": "default_outpatient_classification_of"
+},
+{
+"rela": "default_inpatient_classification_of"
+},
+{
+"rela": "has_associated_finding"
+},
+{
+"rela": "has_direct_morphology"
+},
+{
+"rela": "inheritance_type_of"
+},
+{
+"rela": "has_measured_component"
+},
+{
+"rela": "has_physical_part_of_anatomic_structure"
+},
+{
+"rela": "used_by"
+},
+{
+"rela": "has_manufactured_dose_form"
+},
+{
+"rela": "dose_form_of"
+},
+{
+"rela": "has_method"
+},
+{
+"rela": "gene_encodes_gene_product"
+},
+{
+"rela": "is_not_abnormal_cell_of_disease"
+},
+{
+"rela": "form_of"
+},
+{
+"rela": "subject_relationship_context_of"
+},
+{
+"rela": "is_not_primary_anatomic_site_of_disease"
+},
+{
+"rela": "related_to"
+},
+{
+"rela": "partially_equivalent_to"
+},
+{
+"rela": "finding_method_of"
+},
+{
+"rela": "replaces"
+},
+{
+"rela": "is_modification_of"
+},
+{
+"rela": "active_moiety_of"
+},
+{
+"rela": "causative_agent_of"
+},
+{
+"rela": "has_modification"
+},
+{
+"rela": "finding_site_of"
+},
+{
+"rela": "course_of"
+},
+{
+"rela": "has_gdc_value"
+},
+{
+"rela": "[REL=SY]"
+},
+{
+"rela": "has_free_acid_or_base_form"
+},
+{
+"rela": "may_be_prevented_by"
+},
+{
+"rela": "gene_product_plays_role_in_biological_process"
+},
+{
+"rela": "presentation_strength_numerator_unit_of"
+},
+{
+"rela": "cause_of"
+},
+{
+"rela": "access_instrument_of"
+},
+{
+"rela": "access_device_used_by"
+},
+{
+"rela": "use"
+},
+{
+"rela": "therapeutic_class_of"
+},
+{
+"rela": "temporally_followed_by"
+},
+{
+"rela": "contained_in"
+},
+{
+"rela": "has_form"
+},
+{
+"rela": "primary_mapped_from"
+},
+{
+"rela": "temporally_follows"
+},
+{
+"rela": "location_of"
+},
+{
+"rela": "contains"
+},
+{
+"rela": "gene_mapped_to_disease"
+},
+{
+"rela": "has_entire_anatomy_structure"
+},
+{
+"rela": "uses_substance"
+},
+{
+"rela": "referred_to_by"
+},
+{
+"rela": "realization_of"
+},
+{
+"rela": "other_mapped_to"
+},
+{
+"rela": "is_associated_anatomy_of_gene_product"
+},
+{
+"rela": "occurs_before"
+},
+{
+"rela": "disease_may_have_associated_disease"
+},
+{
+"rela": "ssc"
+},
+{
+"rela": "has_salt_or_ester_form"
+},
+{
+"rela": "has_focus"
+},
+{
+"rela": "has_alternative"
+},
+{
+"rela": "has_doseformgroup"
+},
+{
+"rela": "intent_of"
+},
+{
+"rela": "has_regional_part"
+},
+{
+"rela": "disposition_of"
+},
+{
+"rela": "is_structural_domain_or_motif_of_gene_product"
+},
+{
+"rela": "has_tradename"
+},
+{
+"rela": "has_member"
+},
+{
+"rela": "has_definitional_manifestation"
+},
+{
+"rela": "is_associated_anatomic_site_of"
+},
+{
+"rela": "structural_class_of"
+},
+{
+"rela": "contraindicated_class_of"
+},
+{
+"rela": "concentration_strength_numerator_unit_of"
+},
+{
+"rela": "related_part"
+},
+{
+"rela": "temporal_context_of"
+},
+{
+"rela": "is_stage_of_disease"
+},
+{
+"rela": "is_not_normal_tissue_origin_of_disease"
+},
+{
+"rela": "constitutional_part_of"
+},
+{
+"rela": "default_mapped_from"
+},
+{
+"rela": "refers_to"
+},
+{
+"rela": "procedure_site_of"
+},
+{
+"rela": "subset_includes_concept"
+},
+{
+"rela": "access_of"
+},
+{
+"rela": "see_from"
+},
+{
+"rela": "may_be_cytogenetic_abnormality_of_disease"
+},
+{
+"rela": "disease_has_metastatic_anatomic_site"
+},
+{
+"rela": "is_biochemical_function_of_gene_product"
+},
+{
+"rela": "default_mapped_to"
+},
+{
+"rela": "tradename_of"
+},
+{
+"rela": "regional_part_of"
+},
+{
+"rela": "uniquely_mapped_from"
+},
+{
+"rela": "has_associated_etiologic_finding"
+},
+{
+"rela": "component_of"
+},
+{
+"rela": "see"
+},
+{
+"rela": "has_ingredients"
+},
+{
+"rela": "has_default_outpatient_classification"
+},
+{
+"rela": "has_default_inpatient_classification"
+},
+{
+"rela": "has_constitutional_part"
+},
+{
+"rela": "other_mapped_from"
+},
+{
+"rela": "interprets"
+},
+{
+"rela": "uniquely_mapped_to"
+},
+{
+"rela": "disease_has_associated_disease"
+},
+{
+"rela": "has_branch"
+},
+{
+"rela": "gene_plays_role_in_process"
+},
+{
+"rela": "direct_procedure_site_of"
+},
+{
+"rela": "is_grade_of_disease"
+},
+{
+"rela": "disease_has_normal_tissue_origin"
+},
+{
+"rela": "is_primary_anatomic_site_of_disease"
+},
+{
+"rela": "specimen_of"
+},
+{
+"rela": "target_anatomy_has_procedure"
+},
+{
+"rela": "has_therapeutic_class"
+},
+{
+"rela": "physiologic_effect_of"
+},
+{
+"rela": "multiply_mapped_to"
+},
+{
+"rela": "energy_used_by"
+},
+{
+"rela": "approach_of"
+},
+{
+"rela": "anatomic_structure_is_physical_part_of"
+},
+{
+"rela": "is_target"
+},
+{
+"rela": "branch_of"
+},
+{
+"rela": "measured_component_of"
+},
+{
+"rela": "specialty_of"
+},
+{
+"rela": "has_approach"
+},
+{
+"rela": "associated_etiologic_finding_of"
+},
+{
+"rela": "entry_combination_of"
+},
+{
+"rela": "has_specimen_source_topography"
+},
+{
+"rela": "specimen_source_topography_of"
+},
+{
+"rela": "ingredients_of"
+},
+{
+"rela": "multiply_mapped_from"
+},
+{
+"rela": "continuous_with"
+},
+{
+"rela": "procedure_device_of"
+},
+{
+"rela": "quantified_form_of"
+},
+{
+"rela": "during"
+},
+{
+"rela": "is_chemical_classification_of_gene_product"
+},
+{
+"rela": "has_associated_procedure"
+},
+{
+"rela": "has_quantified_form"
+},
+{
+"rela": "has_indirect_morphology"
+},
+{
+"rela": "gene_product_has_chemical_classification"
+},
+{
+"rela": "associated_procedure_of"
+},
+{
+"rela": "uses_energy"
+},
+{
+"rela": "wound_has_communication_with"
+},
+{
+"rela": "has_communication_with_wound"
+},
+{
+"rela": "onset_of"
+},
+{
+"rela": "procedure_has_excised_anatomy"
+},
+{
+"rela": "alternative_of"
+},
+{
+"rela": "has_entry_combination"
+},
+{
+"rela": "associated_condition_of"
+},
+{
+"rela": "has_onset"
+},
+{
+"rela": "direct_morphology_of"
+},
+{
+"rela": "alias_of"
+},
+{
+"rela": "has_structural_class"
+},
+{
+"rela": "has_associated_condition"
+},
+{
+"rela": "measures"
+},
+{
+"rela": "has_alias"
+},
+{
+"rela": "has_pcdc_os_authorized_value"
+},
+{
+"rela": "instrumentation_of"
+},
+{
+"rela": "expected_outcome_of"
+},
+{
+"rela": "actual_outcome_of"
+},
+{
+"rela": "has_actual_outcome"
+},
+{
+"rela": "has_expected_outcome"
+},
+{
+"rela": "inverse_during"
+},
+{
+"rela": "enzyme_metabolizes_chemical_or_drug"
+},
+{
+"rela": "chemical_or_drug_is_metabolized_by_enzyme"
+},
+{
+"rela": "is_pcdc_os_authorized_value_for_variable"
+},
+{
+"rela": "manifestation_of"
+},
+{
+"rela": "has_pcdc_hl_authorized_value"
+},
+{
+"rela": "ddx"
+},
+{
+"rela": "excised_anatomy_has_procedure"
+},
+{
+"rela": "organism_has_gene"
+},
+{
+"rela": "gene_found_in_organism"
+},
+{
+"rela": "tissue_is_expression_site_of_gene_product"
+},
+{
+"rela": "gene_product_expressed_in_tissue"
+},
+{
+"rela": "member_of"
+},
+{
+"rela": "is_pcdc_hl_authorized_value_for_variable"
+},
+{
+"rela": "has_pcdc_ews_authorized_value"
+},
+{
+"rela": "finding_context_of"
+},
+{
+"rela": "has_finding_context"
+},
+{
+"rela": "is_pcdc_ews_authorized_value_for_variable"
+},
+{
+"rela": "gene_involved_in_pathogenesis_of_disease"
+},
+{
+"rela": "indirect_morphology_of"
+},
+{
+"rela": "gene_involved_in_molecular_abnormality"
+},
+{
+"rela": "molecular_abnormality_involves_gene"
+},
+{
+"rela": "disease_mapped_to_chromosome"
+},
+{
+"rela": "is_metastatic_anatomic_site_of_disease"
+},
+{
+"rela": "included_in"
+},
+{
+"rela": "part_anatomy_structure_of"
+},
+{
+"rela": "parent_of"
+},
+{
+"rela": "has_tributary"
+},
+{
+"rela": "has_defining_characteristic"
+},
+{
+"rela": "uses"
+},
+{
+"rela": "defining_characteristic_of"
+},
+{
+"rela": "precise_ingredient_of"
+},
+{
+"rela": "has_procedure_morphology"
+},
+{
+"rela": "includes"
+},
+{
+"rela": "chromosome_mapped_to_disease"
+},
+{
+"rela": "has_parent"
+},
+{
+"rela": "possibly_replaced_by"
+},
+{
+"rela": "tributary_of"
+},
+{
+"rela": "is_seronet_authorized_value_for_variable"
+},
+{
+"rela": "is_physiologic_effect_of_chemical_or_drug"
+},
+{
+"rela": "chemical_or_drug_has_physiologic_effect"
+},
+{
+"rela": "has_seronet_authorized_value"
+},
+{
+"rela": "has_system"
+},
+{
+"rela": "has_conceptual_part"
+},
+{
+"rela": "system_of"
+},
+{
+"rela": "pathogenesis_of_disease_involves_gene"
+},
+{
+"rela": "measured_by"
+},
+{
+"rela": "has_pcdc_gct_authorized_value"
+},
+{
+"rela": "has_precise_ingredient"
+},
+{
+"rela": "concentration_strength_denominator_unit_of"
+},
+{
+"rela": "is_organism_source_of_gene_product"
+},
+{
+"rela": "gene_product_has_organism_source"
+},
+{
+"rela": "has_pcdc_aml_authorized_value"
+},
+{
+"rela": "cytogenetic_abnormality_involves_chromosome"
+},
+{
+"rela": "is_acc-aha_sars2_authorized_value_for_variable"
+},
+{
+"rela": "specimen_substance_of"
+},
+{
+"rela": "has_specimen_substance"
+},
+{
+"rela": "genetic_biomarker_related_to"
+},
+{
+"rela": "has_procedure_device"
+},
+{
+"rela": "chromosome_involved_in_cytogenetic_abnormality"
+},
+{
+"rela": "has_acc-aha_sars2_authorized_value"
+},
+{
+"rela": "possibly_replaces"
+},
+{
+"rela": "is_pcdc_gct_authorized_value_for_variable"
+},
+{
+"rela": "has_dipg_dmg_authorized_value"
+},
+{
+"rela": "class_of"
+},
+{
+"rela": "is_dipg_dmg_authorized_value_for_variable"
+},
+{
+"rela": "is_pcdc_aml_authorized_value_for_variable"
+},
+{
+"rela": "has_specimen_procedure"
+},
+{
+"rela": "specimen_procedure_of"
+},
+{
+"rela": "procedure_has_partially_excised_anatomy"
+},
+{
+"rela": "has_concentration_strength_denominator_unit"
+},
+{
+"rela": "inheres_in"
+},
+{
+"rela": "has_ctcae_5_parent"
+},
+{
+"rela": "temporally_related_to"
+},
+{
+"rela": "related_to_genetic_biomarker"
+},
+{
+"rela": "is_molecular_abnormality_of_disease"
+},
+{
+"rela": "is_value_for_gdc_property"
+},
+{
+"rela": "disease_has_molecular_abnormality"
+},
+{
+"rela": "is_location_of_anatomic_structure"
+},
+{
+"rela": "biological_process_has_associated_location"
+},
+{
+"rela": "anatomic_structure_has_location"
+},
+{
+"rela": "procedure_has_target_anatomy"
+},
+{
+"rela": "is_location_of_biological_process"
+},
+{
+"rela": "uses_device"
+},
+{
+"rela": "has_inherent_attribute"
+},
+{
+"rela": "has_entry_term"
+},
+{
+"rela": "has_device_intended_site"
+},
+{
+"rela": "procedure_approach_of"
+},
+{
+"rela": "device_intended_site_of"
+},
+{
+"rela": "has_procedure_approach"
+},
+{
+"rela": "surgical_approach_of"
+},
+{
+"rela": "has_surgical_approach"
+},
+{
+"rela": "has_direct_device"
+},
+{
+"rela": "entry_term_of"
+},
+{
+"rela": "has_class"
+},
+{
+"rela": "finding_informer_of"
+},
+{
+"rela": "has_finding_informer"
+},
+{
+"rela": "has_pcdc_all_authorized_value"
+},
+{
+"rela": "process_includes_biological_process"
+},
+{
+"rela": "procedure_morphology_of"
+},
+{
+"rela": "disease_excludes_metastatic_anatomic_site"
+},
+{
+"rela": "has_part_anatomy_structure"
+},
+{
+"rela": "associated_disease"
+},
+{
+"rela": "is_pcdc_all_authorized_value_for_variable"
+},
+{
+"rela": "has_pathology"
+},
+{
+"rela": "partially_excised_anatomy_has_procedure"
+},
+{
+"rela": "biological_process_is_part_of_process"
+},
+{
+"rela": "pharmaceutical_state_of_matter_of"
+},
+{
+"rela": "indirect_procedure_site_of"
+},
+{
+"rela": "severity_of"
+},
+{
+"rela": "has_pharmaceutical_state_of_matter"
+},
+{
+"rela": "has_severity"
+},
+{
+"rela": "conceptual_part_of"
+},
+{
+"rela": "has_access_instrument"
+},
+{
+"rela": "disease_mapped_to_gene"
+},
+{
+"rela": "proximal_to"
+},
+{
+"rela": "has_contraindicated_class"
+},
+{
+"rela": "has_property"
+},
+{
+"rela": "has_presentation_strength_numerator_value"
+},
+{
+"rela": "presentation_strength_numerator_value_of"
+},
+{
+"rela": "is_not_molecular_abnormality_of_disease"
+},
+{
+"rela": "disease_excludes_molecular_abnormality"
+},
+{
+"rela": "has_ooro_pc_value"
+},
+{
+"rela": "distal_to"
+},
+{
+"rela": "adjectival_form_of"
+},
+{
+"rela": "has_scale_type"
+},
+{
+"rela": "scale_type_of"
+},
+{
+"rela": "related_object"
+},
+{
+"rela": "is_cytogenetic_abnormality_of_disease"
+},
+{
+"rela": "noun_form_of"
+},
+{
+"rela": "constitutes"
+},
+{
+"rela": "disease_has_cytogenetic_abnormality"
+},
+{
+"rela": "sends_output_to"
+},
+{
+"rela": "receives_input_from"
+},
+{
+"rela": "has_print_name"
+},
+{
+"rela": "consists_of"
+},
+{
+"rela": "property_of"
+},
+{
+"rela": "is_ooro_pc_value_of"
+},
+{
+"rela": "boss_of"
+},
+{
+"rela": "has_boss"
+},
+{
+"rela": "print_name_of"
+},
+{
+"rela": "may_be_abnormal_cell_of_disease"
+},
+{
+"rela": "disease_may_have_abnormal_cell"
+},
+{
+"rela": "superior_to"
+},
+{
+"rela": "continuous_distally_with"
+},
+{
+"rela": "inferior_to"
+},
+{
+"rela": "direct_substance_of"
+},
+{
+"rela": "chemotherapy_regimen_has_component"
+},
+{
+"rela": "has_contraindicated_drug"
+},
+{
+"rela": "gene_product_is_element_in_pathway"
+},
+{
+"rela": "may_treat"
+},
+{
+"rela": "associated_genetic_condition"
+},
+{
+"rela": "has_concentration_strength_numerator_value"
+},
+{
+"rela": "concentration_strength_numerator_value_of"
+},
+{
+"rela": "disease_has_finding"
+},
+{
+"rela": "continuous_proximally_with"
+},
+{
+"rela": "has_gene_product_element"
+},
+{
+"rela": "has_ctdc_value"
+},
+{
+"rela": "has_basic_dose_form"
+},
+{
+"rela": "analyzes"
+},
+{
+"rela": "analyzed_by"
+},
+{
+"rela": "icd_dagger"
+},
+{
+"rela": "is_mechanism_of_action_of_chemical_or_drug"
+},
+{
+"rela": "chemical_or_drug_has_mechanism_of_action"
+},
+{
+"rela": "has_instrumentation"
+},
+{
+"rela": "procedure_has_completely_excised_anatomy"
+},
+{
+"rela": "procedure_context_of"
+},
+{
+"rela": "has_procedure_context"
+},
+{
+"rela": "ctcae_5_parent_of"
+},
+{
+"rela": "gene_product_affected_by_chemical_or_drug"
+},
+{
+"rela": "uses_access_device"
+},
+{
+"rela": "cell_type_or_tissue_affected_by_chemical_or_drug"
+},
+{
+"rela": "diagnostic_criteria_of"
+},
+{
+"rela": "chemical_or_drug_affects_cell_type_or_tissue"
+},
+{
+"rela": "pathology_of"
+},
+{
+"rela": "has_sign_or_symptom"
+},
+{
+"rela": "has_related_factor"
+},
+{
+"rela": "related_factor_of"
+},
+{
+"rela": "induces"
+},
+{
+"rela": "may_be_diagnosed_by"
+},
+{
+"rela": "induced_by"
+},
+{
+"rela": "focus_of"
+},
+{
+"rela": "gene_product_is_physical_part_of"
+},
+{
+"rela": "is_ctdc_value_of"
+},
+{
+"rela": "direct_left_of"
+},
+{
+"rela": "direct_right_of"
+},
+{
+"rela": "has_diagnostic_criteria"
+},
+{
+"rela": "may_diagnose"
+},
+{
+"rela": "basic_dose_form_of"
+},
+{
+"rela": "gene_associated_with_disease"
+},
+{
+"rela": "is_not_cytogenetic_abnormality_of_disease"
+},
+{
+"rela": "complex_has_physical_part"
+},
+{
+"rela": "disease_excludes_cytogenetic_abnormality"
+},
+{
+"rela": "gene_product_has_biochemical_function"
+},
+{
+"rela": "disease_has_associated_gene"
+},
+{
+"rela": "associated_with_malfunction_of_gene_product"
+},
+{
+"rela": "gene_product_malfunction_associated_with_disease"
+},
+{
+"rela": "completely_excised_anatomy_has_procedure"
+},
+{
+"rela": "is_component_of_chemotherapy_regimen"
+},
+{
+"rela": "segmental_supply_of"
+},
+{
+"rela": "has_segmental_supply"
+},
+{
+"rela": "anterior_to"
+},
+{
+"rela": "posterior_to"
+},
+{
+"rela": "has_route_of_administration"
+},
+{
+"rela": "route_of_administration_of"
+},
+{
+"rela": "chemical_or_drug_affects_gene_product"
+},
+{
+"rela": "pharmaceutical_intended_site_of"
+},
+{
+"rela": "has_pharmaceutical_intended_site"
+},
+{
+"rela": "state_of_matter_of"
+},
+{
+"rela": "do_not_code_with"
+},
+{
+"rela": "has_state_of_matter"
+},
+{
+"rela": "scale_of"
+},
+{
+"rela": "has_scale"
+},
+{
+"rela": "disease_may_have_normal_cell_origin"
+},
+{
+"rela": "may_be_normal_cell_origin_of_disease"
+},
+{
+"rela": "is_associated_disease_of"
+},
+{
+"rela": "associated_function_of"
+},
+{
+"rela": "characterized_by"
+},
+{
+"rela": "characterizes"
+},
+{
+"rela": "medial_to"
+},
+{
+"rela": "lateral_to"
+},
+{
+"rela": "dose_form_intended_site_of"
+},
+{
+"rela": "is_not_metastatic_anatomic_site_of_disease"
+},
+{
+"rela": "has_dose_form_intended_site"
+},
+{
+"rela": "special_category_includes_neoplasm"
+},
+{
+"rela": "has_compositional_material"
+},
+{
+"rela": "neoplasm_has_special_category"
+},
+{
+"rela": "indirect_device_of"
+},
+{
+"rela": "compositional_material_of"
+},
+{
+"rela": "disease_excludes_primary_anatomic_site"
+},
+{
+"rela": "articulates_with"
+},
+{
+"rela": "icd_asterisk"
+},
+{
+"rela": "drains_into"
+},
+{
+"rela": "receives_drainage_from"
+},
+{
+"rela": "pcdc_data_type_of"
+},
+{
+"rela": "has_pcdc_data_type"
+},
+{
+"rela": "sign_or_symptom_of"
+},
+{
+"rela": "has_supersystem"
+},
+{
+"rela": "supersystem_of"
+},
+{
+"rela": "biological_process_has_initiator_process"
+},
+{
+"rela": "process_initiates_biological_process"
+},
+{
+"rela": "priority_of"
+},
+{
+"rela": "has_priority"
+},
+{
+"rela": "has_lab_number"
+},
+{
+"rela": "disease_has_normal_cell_origin"
+},
+{
+"rela": "may_be_associated_disease_of_disease"
+},
+{
+"rela": "arterial_supply_of"
+},
+{
+"rela": "has_arterial_supply"
+},
+{
+"rela": "has_disposition"
+},
+{
+"rela": "may_prevent"
+},
+{
+"rela": "human_disease_maps_to_eo_disease"
+},
+{
+"rela": "eo_disease_maps_to_human_disease"
+},
+{
+"rela": "has_access"
+},
+{
+"rela": "biomarker_type_includes_gene_product"
+},
+{
+"rela": "gene_product_encoded_by_gene"
+},
+{
+"rela": "gene_product_is_biomarker_type"
+},
+{
+"rela": "has_specimen_source_identity"
+},
+{
+"rela": "specimen_source_identity_of"
+},
+{
+"rela": "bounded_by"
+},
+{
+"rela": "pharmaceutical_administration_method_of"
+},
+{
+"rela": "has_pharmaceutical_administration_method"
+},
+{
+"rela": "may_be_finding_of_disease"
+},
+{
+"rela": "has_consumer_friendly_form"
+},
+{
+"rela": "has_icdc_value"
+},
+{
+"rela": "biological_process_has_initiator_chemical_or_drug"
+},
+{
+"rela": "disease_has_abnormal_cell"
+},
+{
+"rela": "has_associated_function"
+},
+{
+"rela": "bounds"
+},
+{
+"rela": "chemical_or_drug_initiates_biological_process"
+},
+{
+"rela": "nerve_supply_of"
+},
+{
+"rela": "has_nerve_supply"
+},
+{
+"rela": "has_recipient_category"
+},
+{
+"rela": "recipient_category_of"
+},
+{
+"rela": "presentation_strength_denominator_unit_of"
+},
+{
+"rela": "has_presentation_strength_denominator_unit"
+},
+{
+"rela": "consumer_friendly_form_of"
+},
+{
+"rela": "consider_from"
+},
+{
+"rela": "has_target"
+},
+{
+"rela": "homonym_for"
+},
+{
+"rela": "acted_on_by_process"
+},
+{
+"rela": "process_acts_on"
+},
+{
+"rela": "icdc_value_of"
+},
+{
+"rela": "has_clinician_form"
+},
+{
+"rela": "has_property_type"
+},
+{
+"rela": "process_output_of"
+},
+{
+"rela": "has_process_output"
+},
+{
+"rela": "occurs_in"
+},
+{
+"rela": "has_indirect_device"
+},
+{
+"rela": "lab_number_of"
+},
+{
+"rela": "biological_process_results_from_biological_process"
+},
+{
+"rela": "gene_is_element_in_pathway"
+},
+{
+"rela": "has_transliterated_form"
+},
+{
+"rela": "biological_process_has_result_biological_process"
+},
+{
+"rela": "has_concentration_strength_numerator_unit"
+},
+{
+"rela": "consider"
+},
+{
+"rela": "has_measurement_method"
+},
+{
+"rela": "has_at_risk_population"
+},
+{
+"rela": "population_at_risk_for"
+},
+{
+"rela": "pathway_has_gene_element"
+},
+{
+"rela": "has_specimen_source_morphology"
+},
+{
+"rela": "attaches_to"
+},
+{
+"rela": "specimen_source_morphology_of"
+},
+{
+"rela": "clinician_form_of"
+},
+{
+"rela": "develops_from"
+},
+{
+"rela": "homonym_of"
+},
+{
+"rela": "transliterated_form_of"
+},
+{
+"rela": "allele_has_abnormality"
+},
+{
+"rela": "abnormality_associated_with_allele"
+},
+{
+"rela": "measurement_method_of"
+},
+{
+"rela": "receives_attachment_from"
+},
+{
+"rela": "has_direct_site"
+},
+{
+"rela": "secondary_segmental_supply_of"
+},
+{
+"rela": "has_secondary_segmental_supply"
+},
+{
+"rela": "property_type_of"
+},
+{
+"rela": "has_clinical_course"
+},
+{
+"rela": "venous_drainage_of"
+},
+{
+"rela": "mapping_qualifier_of"
+},
+{
+"rela": "anteroinferior_to"
+},
+{
+"rela": "has_venous_drainage"
+},
+{
+"rela": "posterosuperior_to"
+},
+{
+"rela": "has_mapping_qualifier"
+},
+{
+"rela": "connected_to"
+},
+{
+"rela": "has_presentation_strength_denominator_value"
+},
+{
+"rela": "presentation_strength_denominator_value_of"
+},
+{
+"rela": "has_expanded_form"
+},
+{
+"rela": "technique_of"
+},
+{
+"rela": "substance_used_by"
+},
+{
+"rela": "direct_site_of"
+},
+{
+"rela": "has_answer"
+},
+{
+"rela": "has_technique"
+},
+{
+"rela": "answer_to"
+},
+{
+"rela": "expanded_form_of"
+},
+{
+"rela": "biological_process_has_result_anatomy"
+},
+{
+"rela": "has_imaged_location"
+},
+{
+"rela": "develops_into"
+},
+{
+"rela": "is_sterile"
+},
+{
+"rela": "answer_to_is_sterile"
+},
+{
+"rela": "is_imaged_location_for"
+},
+{
+"rela": "has_panel_element"
+},
+{
+"rela": "anatomy_originated_from_biological_process"
+},
+{
+"rela": "method_of_possibly_included"
+},
+{
+"rela": "panel_element_of"
+},
+{
+"rela": "has_subject_of_information"
+},
+{
+"rela": "subject_of_information_of"
+},
+{
+"rela": "is_abnormality_of_gene"
+},
+{
+"rela": "gene_has_abnormality"
+},
+{
+"rela": "mechanism_of_action_of"
+},
+{
+"rela": "primary_segmental_supply_of"
+},
+{
+"rela": "has_primary_segmental_supply"
+},
+{
+"rela": "has_mechanism_of_action"
+},
+{
+"rela": "has_intent"
+},
+{
+"rela": "has_possibly_included_method"
+},
+{
+"rela": "has_realization"
+},
+{
+"rela": "surrounded_by"
+},
+{
+"rela": "surrounds"
+},
+{
+"rela": "origin_of"
+},
+{
+"rela": "has_origin"
+},
+{
+"rela": "has_interpretation"
+},
+{
+"rela": "has_possibly_included_procedure_site"
+},
+{
+"rela": "has_contraindicated_physiologic_effect"
+},
+{
+"rela": "has_risk_factor"
+},
+{
+"rela": "is_modality_type_for"
+},
+{
+"rela": "risk_factor_of"
+},
+{
+"rela": "contraindicated_physiologic_effect_of"
+},
+{
+"rela": "has_inherent_location"
+},
+{
+"rela": "inherent_location_of"
+},
+{
+"rela": "gene_product_sequence_variation_encoded_by_gene_mutant"
+},
+{
+"rela": "gene_mutant_encodes_gene_product_sequence_variation"
+},
+{
+"rela": "has_pro-ctcae_parent"
+},
+{
+"rela": "has_imaging_focus"
+},
+{
+"rela": "is_imaging_focus_of"
+},
+{
+"rela": "inactive_ingredient_of"
+},
+{
+"rela": "procedure_site_of_possibly_included"
+},
+{
+"rela": "procedure_device_of_possibly_included"
+},
+{
+"rela": "product_monograph_title_of"
+},
+{
+"rela": "has_product_monograph_title"
+},
+{
+"rela": "exhibited_by"
+},
+{
+"rela": "endogenous_product_related_to"
+},
+{
+"rela": "exhibits"
+},
+{
+"rela": "anterosuperior_to"
+},
+{
+"rela": "posteroinferior_to"
+},
+{
+"rela": "may_be_normal_tissue_origin_of_disease"
+},
+{
+"rela": "has_translation"
+},
+{
+"rela": "biological_process_has_result_chemical_or_drug"
+},
+{
+"rela": "has_possibly_included_procedure_device"
+},
+{
+"rela": "is_marked_by_gene_product"
+},
+{
+"rela": "procedure_may_have_partially_excised_anatomy"
+},
+{
+"rela": "chemical_or_drug_is_product_of_biological_process"
+},
+{
+"rela": "gene_product_is_biomarker_of"
+},
+{
+"rela": "has_modality_type"
+},
+{
+"rela": "is_related_to_endogenous_product"
+},
+{
+"rela": "insertion_of"
+},
+{
+"rela": "has_insertion"
+},
+{
+"rela": "has_precondition"
+},
+{
+"rela": "precondition_of"
+},
+{
+"rela": "has_associated_observation"
+},
+{
+"rela": "has_finding_method"
+},
+{
+"rela": "procedure_may_have_excised_anatomy"
+},
+{
+"rela": "translation_of"
+},
+{
+"rela": "lymphatic_drainage_of"
+},
+{
+"rela": "has_lymphatic_drainage"
+},
+{
+"rela": "has_inc_parent"
+},
+{
+"rela": "active_metabolites_of"
+},
+{
+"rela": "has_multi_level_category"
+},
+{
+"rela": "gene_product_has_associated_anatomy"
+},
+{
+"rela": "evaluation_of"
+},
+{
+"rela": "derives_from"
+},
+{
+"rela": "derives"
+},
+{
+"rela": "chemical_or_drug_affects_abnormal_cell"
+},
+{
+"rela": "abnormal_cell_affected_by_chemical_or_drug"
+},
+{
+"rela": "has_single_level_category"
+},
+{
+"rela": "has_suffix"
+},
+{
+"rela": "biological_process_involves_gene_product"
+},
+{
+"rela": "excised_anatomy_may_have_procedure"
+},
+{
+"rela": "is_pro-ctcae_attribute_value_of"
+},
+{
+"rela": "uses_excluded_substance"
+},
+{
+"rela": "associated_observation_of"
+},
+{
+"rela": "partially_excised_anatomy_may_have_procedure"
+},
+{
+"rela": "has_extent"
+},
+{
+"rela": "extent_of"
+},
+{
+"rela": "has_active_metabolites"
+},
+{
+"rela": "substance_used_by_excluded"
+},
+{
+"rela": "has_pro-ctcae_attribute_value"
+},
+{
+"rela": "disease_may_have_normal_tissue_origin"
+},
+{
+"rela": "has_pro-ctcae_attribute"
+},
+{
+"rela": "is_pro-ctcae_attribute_of"
+},
+{
+"rela": "is_pro-ctcae_parent_of"
+},
+{
+"rela": "is_not_finding_of_disease"
+},
+{
+"rela": "suffix_of"
+},
+{
+"rela": "has_evaluation"
+},
+{
+"rela": "negatively_regulates"
+},
+{
+"rela": "concept_in_subset"
+},
+{
+"rela": "adheres_to"
+},
+{
+"rela": "has_adherent"
+},
+{
+"rela": "biological_process_involves_chemical_or_drug"
+},
+{
+"rela": "has_permuted_term"
+},
+{
+"rela": "chemical_or_drug_plays_role_in_biological_process"
+},
+{
+"rela": "has_divisor"
+},
+{
+"rela": "adjacent_to"
+},
+{
+"rela": "projects_from"
+},
+{
+"rela": "has_coating_material"
+},
+{
+"rela": "has_projection"
+},
+{
+"rela": "right_medial_to"
+},
+{
+"rela": "right_lateral_to"
+},
+{
+"rela": "left_lateral_to"
+},
+{
+"rela": "left_medial_to"
+},
+{
+"rela": "coating_material_of"
+},
+{
+"rela": "inc_parent_of"
+},
+{
+"rela": "pharmacokinetics_of"
+},
+{
+"rela": "has_excluded_procedure_site"
+},
+{
+"rela": "gene_is_biomarker_of"
+},
+{
+"rela": "has_phenotype"
+},
+{
+"rela": "procedure_may_have_completely_excised_anatomy"
+},
+{
+"rela": "projects_to"
+},
+{
+"rela": "permuted_term_of"
+},
+{
+"rela": "disease_has_accepted_treatment_with_regimen"
+},
+{
+"rela": "has_physiologic_state"
+},
+{
+"rela": "receives_projection"
+},
+{
+"rela": "substance_used_by_possibly_included"
+},
+{
+"rela": "regimen_has_accepted_use_for_disease"
+},
+{
+"rela": "disease_is_stage"
+},
+{
+"rela": "uses_possibly_included_substance"
+},
+{
+"rela": "disease_is_marked_by_gene"
+},
+{
+"rela": "has_pharmacokinetics"
+},
+{
+"rela": "phenotype_of"
+},
+{
+"rela": "physiologic_state_of"
+},
+{
+"rela": "positively_regulates"
+},
+{
+"rela": "disease_excludes_normal_cell_origin"
+},
+{
+"rela": "has_possibly_included_pathology"
+},
+{
+"rela": "procedure_has_imaged_anatomy"
+},
+{
+"rela": "has_specimen"
+},
+{
+"rela": "supported_concept_property_in"
+},
+{
+"rela": "efferent_to"
+},
+{
+"rela": "gene_is_biomarker_type"
+},
+{
+"rela": "completely_excised_anatomy_may_have_procedure"
+},
+{
+"rela": "surgical_extent_of"
+},
+{
+"rela": "pathology_of_possibly_included"
+},
+{
+"rela": "revision_status_of"
+},
+{
+"rela": "has_view_type"
+},
+{
+"rela": "has_surgical_extent"
+},
+{
+"rela": "unit_of_presentation_of"
+},
+{
+"rela": "has_supported_concept_property"
+},
+{
+"rela": "afferent_to"
+},
+{
+"rela": "negatively_regulated_by"
+},
+{
+"rela": "is_view_type_for"
+},
+{
+"rela": "biomarker_type_includes_gene"
+},
+{
+"rela": "has_unit_of_presentation"
+},
+{
+"rela": "classifies_class_code"
+},
+{
+"rela": "connection_type_of"
+},
+{
+"rela": "imaged_anatomy_has_procedure"
+},
+{
+"rela": "has_excluded_procedure_device"
+},
+{
+"rela": "has_given_pharmaceutical_substance"
+},
+{
+"rela": "method_of_excluded"
+},
+{
+"rela": "procedure_site_of_excluded"
+},
+{
+"rela": "has_course"
+},
+{
+"rela": "process_involves_gene"
+},
+{
+"rela": "has_excluded_method"
+},
+{
+"rela": "has_revision_status"
+},
+{
+"rela": "has_locale"
+},
+{
+"rela": "divisor_of"
+},
+{
+"rela": "gene_product_has_structural_domain_or_motif"
+},
+{
+"rela": "locale_of"
+},
+{
+"rela": "has_connection_type"
+},
+{
+"rela": "procedure_device_of_excluded"
+},
+{
+"rela": "has_pharmaceutical_route"
+},
+{
+"rela": "is_given_pharmaceutical_substance_for"
+},
+{
+"rela": "is_pharmaceutical_route_for"
+},
+{
+"rela": "has_owning_subsection"
+},
+{
+"rela": "disease_excludes_abnormal_cell"
+},
+{
+"rela": "forms"
+},
+{
+"rela": "associated_procedure_of_excluded"
+},
+{
+"rela": "relative_to_part_of"
+},
+{
+"rela": "effect_may_be_inhibited_by"
+},
+{
+"rela": "may_inhibit_effect_of"
+},
+{
+"rela": "has_patient_type"
+},
+{
+"rela": "before"
+},
+{
+"rela": "class_code_classified_by"
+},
+{
+"rela": "owning_subsection_of"
+},
+{
+"rela": "disease_may_have_cytogenetic_abnormality"
+},
+{
+"rela": "has_filling"
+},
+{
+"rela": "has_excluded_specimen"
+},
+{
+"rela": "has_excluded_associated_procedure"
+},
+{
+"rela": "patient_type_of"
+},
+{
+"rela": "eo_disease_has_property_or_attribute"
+},
+{
+"rela": "loinc_number_of"
+},
+{
+"rela": "has_product_characteristic"
+},
+{
+"rela": "has_laterality"
+},
+{
+"rela": "episodicity_of"
+},
+{
+"rela": "life_circumstance_of"
+},
+{
+"rela": "has_episodicity"
+},
+{
+"rela": "specimen_of_excluded"
+},
+{
+"rela": "filling_of"
+},
+{
+"rela": "positively_regulated_by"
+},
+{
+"rela": "has_ped-pro-ctcae_attribute_value"
+},
+{
+"rela": "part_referred_to_by"
+},
+{
+"rela": "is_property_or_attribute_of_eo_disease"
+},
+{
+"rela": "is_ped-pro-ctcae_attribute_value_of"
+},
+{
+"rela": "gene_product_variant_of_gene_product"
+},
+{
+"rela": "gene_product_has_gene_product_variant"
+},
+{
+"rela": "has_life_circumstance"
+},
+{
+"rela": "product_characteristic_of"
+},
+{
+"rela": "target_population_of"
+},
+{
+"rela": "has_target_population"
+},
+{
+"rela": "regulates"
+},
+{
+"rela": "process_extends_to"
+},
+{
+"rela": "has_result"
+},
+{
+"rela": "has_excluded_pathology"
+},
+{
+"rela": "[REL=QB]"
+},
+{
+"rela": "result_of"
+},
+{
+"rela": "eo_anatomy_is_associated_with_eo_disease"
+},
+{
+"rela": "has_count_of_active_ingredient"
+},
+{
+"rela": "full_grown_phenotype_of"
+},
+{
+"rela": "transforms_from"
+},
+{
+"rela": "has_inheritance_type"
+},
+{
+"rela": "has_time_modifier"
+},
+{
+"rela": "after"
+},
+{
+"rela": "time_aspect_of"
+},
+{
+"rela": "has_specialty"
+},
+{
+"rela": "regulated_by"
+},
+{
+"rela": "challenge_of"
+},
+{
+"rela": "has_time_aspect"
+},
+{
+"rela": "has_challenge"
+},
+{
+"rela": "formed_by"
+},
+{
+"rela": "pathology_of_excluded"
+},
+{
+"rela": "associated_procedure_of_possibly_included"
+},
+{
+"rela": "may_qualify"
+},
+{
+"rela": "has_temporal_context"
+},
+{
+"rela": "eo_disease_has_associated_eo_anatomy"
+},
+{
+"rela": "pharmaceutical_transformation_of"
+},
+{
+"rela": "may_be_qualified_by"
+},
+{
+"rela": "has_add_on_code"
+},
+{
+"rela": "has_possibly_included_associated_procedure"
+},
+{
+"rela": "has_full_grown_phenotype"
+},
+{
+"rela": "count_of_active_ingredient_of"
+},
+{
+"rela": "transforms_into"
+},
+{
+"rela": "has_loinc_number"
+},
+{
+"rela": "add_on_code_for"
+},
+{
+"rela": "has_pharmaceutical_transformation"
+},
+{
+"rela": "time_modifier_of"
+},
+{
+"rela": "extended_to_by_process"
+}
+]
