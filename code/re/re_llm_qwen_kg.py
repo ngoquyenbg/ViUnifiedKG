@@ -135,7 +135,7 @@ def call(cond, items, tries=4):
     msg = 'Classify the relation for each item:\n' + '\n'.join(json.dumps(it, ensure_ascii=False) for it in items)
     for attempt in range(tries):
         try:
-            r = requests.post(API, json={'model': 'Qwen/Qwen3.6-27B-FP8', 'temperature': 0.0, 'max_tokens': 900,
+            r = requests.post(API, json={'model': 'Qwen/Qwen3.8-27B', 'temperature': 0.0, 'max_tokens': 900,
                                          'chat_template_kwargs': {'enable_thinking': False},
                                          'messages': [{'role': 'system', 'content': system_prompt(cond)},
                                                       {'role': 'user', 'content': msg}]}, timeout=300)
