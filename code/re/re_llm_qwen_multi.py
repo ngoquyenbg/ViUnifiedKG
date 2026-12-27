@@ -110,7 +110,7 @@ def run(ds, cond, workers, split='test'):
         msg = 'Classify the relation for each item:\n' + '\n'.join(json.dumps(x, ensure_ascii=False) for x in pay)
         for t in range(tries):
             try:
-                rr = requests.post(Q.API, json={'model': 'Qwen/Qwen3.6-27B-FP8', 'temperature': 0.0, 'max_tokens': 900,
+                rr = requests.post(Q.API, json={'model': 'Qwen/Qwen3.8-27B', 'temperature': 0.0, 'max_tokens': 900,
                                                 'chat_template_kwargs': {'enable_thinking': False},
                                                 'messages': [{'role': 'system', 'content': sysp}, {'role': 'user', 'content': msg}]},
                                    timeout=300)
