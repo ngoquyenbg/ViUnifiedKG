@@ -26,7 +26,7 @@ KG = f'{PROJECT_ROOT}/UnifiedKG/ViUnifiedKG'
 EL_TEST = f'{PROJECT_ROOT}/experiments/vimedner/EL_test.jsonl'
 CKPT = f'{PROJECT_ROOT}/models/phobert_kgi_warmstart_contrastive'
 API = 'http://localhost:8003/v1/chat/completions'
-MODEL = 'Qwen/Qwen3.6-27B-FP8'
+MODEL = 'Qwen/Qwen3.8-27B'
 OUT = f'{PROJECT_ROOT}/experiments/el/vimedner_llm.jsonl'
 LLM_BATCH = 4
 
