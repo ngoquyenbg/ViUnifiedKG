@@ -8,6 +8,7 @@ mkdir -p $PROJECT_ROOT/outputs/data
 $PY kg_stats.py
 $PY diag_kg.py
 $PY eq4_table.py
+$PY identity_ablation_table.py
 $PY joint_dose.py $PROJECT_ROOT/outputs/data/joint_dose.json
 $PY re_error_ceiling.py $PROJECT_ROOT/UnifiedKG/ViUnifiedKG
 $PY llm_controls.py

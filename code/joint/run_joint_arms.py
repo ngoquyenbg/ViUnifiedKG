@@ -2,7 +2,9 @@
 """Run joint_ner_re.py for several KG arms x seeds of one schema, in parallel when GPU memory allows. A failed run
 is retried once. Checkpoints are deleted after predictions have been written.
 
-Arms: nokg | kg (both channels) | kgemb (identity channel only) | kgfam (relational channel only).
+Arms: nokg | kg (both channels) | kgemb (identity channel only) | kgfam (relational channel only) |
+idflag, idsemtype, idrandnode, idtext, idcomplex (identity channel only, node vector replaced by a variant from
+kg_embedding/build_joint_identity_npz.py).
 
   python run_joint_arms.py --schema ddi --prefix ddi --arms nokg,kg,kgemb,kgfam --seeds 42,7,123 --gpus 0
 """
@@ -16,7 +18,14 @@ CODE_DIR = os.path.dirname(os.path.abspath(__file__))
 PY = f'{PYTHON_BIN}'
 KG_MAIN = f'{PROJECT_ROOT}/UnifiedKG/ViUnifiedKG'
 KG_MAIN_EMB = KG_MAIN + '/emb_uofam/combo_rgcn2_d256+complex_d512_s42.npz'
-ARMS = {'nokg': [], }
+ARMS = {'nokg': [], 'kg': ['--kg', '--kg_snap', KG_MAIN, '--kg_emb', KG_MAIN_EMB],
+        'kgemb': ['--kg', '--kg_snap', KG_MAIN, '--kg_emb', KG_MAIN_EMB, '--kg_parts', 'emb'],
+        'kgfam': ['--kg', '--kg_snap', KG_MAIN, '--kg_emb', KG_MAIN_EMB, '--kg_parts', 'fam']}
+# Identity channel variants (identity channel only, node vector replaced), built by
+# kg_embedding/build_joint_identity_npz.py
+IDAB = KG_MAIN + '/emb_joint_identity_ablation'
+for _v in ('flag', 'semtype', 'randnode', 'text', 'complex'):
+    ARMS[f'id{_v}'] = ['--kg', '--kg_snap', KG_MAIN, '--kg_emb', f'{IDAB}/{_v}.npz', '--kg_parts', 'emb']
 env = {**os.environ, 'PYTHONHASHSEED': '0', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8'}
 
 

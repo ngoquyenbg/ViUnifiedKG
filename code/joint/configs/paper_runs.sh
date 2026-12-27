@@ -1,6 +1,6 @@
 #!/bin/bash
 # Joint NER--RE model. Runs of the end-to-end RE table (n2c2 2010), the generality table (EQ4),
-# the KG channel ablation table. Requires PROJECT_ROOT. Optional PYTHON, GPUS (default 0).
+# the KG channel ablation table and the identity channel ablation table. Requires PROJECT_ROOT. Optional PYTHON, GPUS (default 0).
 set -e
 cd "$(dirname "$0")/.."
 PY=${PYTHON:-python}; G=${GPUS:-0}
@@ -29,4 +29,9 @@ done
 # Joint model without the KG, seed 42, with development predictions for the hybrid models (re/hybrid_multi.py)
 for s in n2c2_2018_full:n2c2full bc5cdr:bc5cdr ddi:ddi; do
   $PY joint_ner_re.py --schema ${s%%:*} --seed 42 --gpu ${G%%,*} --tag ${s##*:}_nokgprob_s42 --dump_dev
+done
+
+# Identity channel ablation (node vector of the identity channel replaced, see kg_embedding/build_joint_identity_npz.py)
+for s in n2c2_2018_full:n2c2full bc5cdr:bc5cdr ddi:ddi; do
+  $RUN --schema ${s%%:*} --prefix ${s##*:} --arms idflag,idsemtype,idrandnode,idtext,idcomplex --seeds 42,7,123
 done

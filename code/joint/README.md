@@ -24,6 +24,7 @@
 | `kg` | `--kg --kg_snap <graph> --kg_emb <combined embeddings>` (both channels) |
 | `kgemb` | as `kg`, plus `--kg_parts emb` (identity channel only) |
 | `kgfam` | as `kg`, plus `--kg_parts fam` (relational channel only) |
+| `idflag`, `idsemtype`, `idrandnode`, `idtext`, `idcomplex` | as `kgemb`, with the node vector replaced by a variant from `kg_embedding/build_joint_identity_npz.py` (identity channel ablation) |
 
 ## Run
 

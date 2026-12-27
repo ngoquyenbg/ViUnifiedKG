@@ -32,3 +32,6 @@ $PY build_soft_kg_termvecs.py --kg_emb $EMB/rgcn2_d256_s42.npz --encoder $PROJEC
 # Node embedding variants with identity knowledge only (random vector per concept, per semantic type)
 mkdir -p $SNAP/emb_identity_ablation
 $PY build_identity_npz.py
+
+# Node vector variants for the identity channel of the joint model (identity channel ablation)
+$PY build_joint_identity_npz.py

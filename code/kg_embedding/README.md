@@ -7,6 +7,7 @@
 | `whiten_emb.py` | PCA whitening (variant used by the deep injection mechanism of RE). |
 | `build_soft_kg_termvecs.py` | Term vectors for KGF soft matching. |
 | `build_identity_npz.py` | Node embedding variants with identity knowledge only (random vector per concept, per semantic type). |
+| `build_joint_identity_npz.py` | Node vector variants for the identity channel of the joint model (match flag, random per semantic type, random per concept, text features, ComplEx). |
 
 **Input.** The graph `UnifiedKG/ViUnifiedKG/` (`nodes.jsonl`, `edges.jsonl`) and the text feature index of the nodes `UnifiedKG/ViUnifiedKG/kg_cui_index_xlmrbase_terms.npz`.
 
